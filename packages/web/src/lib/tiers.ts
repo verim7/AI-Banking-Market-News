@@ -217,6 +217,7 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Kakao Pay Securities', group: 'tier3', basis: 'South Korean securities brokerage', aliases: ['KakaoPay Securities'] },
   { name: 'NH Investment & Securities', group: 'tier3', basis: 'South Korean securities brokerage (NongHyup)' },
   { name: 'Stafford Building Society', group: 'tier3', basis: 'UK building society' },
+  { name: 'Scottish Building Society', group: 'tier3', basis: 'UK building society' },
   { name: 'Tamilnad Mercantile Bank', group: 'tier3', basis: 'Indian private-sector bank', aliases: ['TMB'] },
   { name: 'Federal Bank', group: 'tier3', basis: 'Indian private-sector bank' },
 
