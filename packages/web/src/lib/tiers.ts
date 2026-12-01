@@ -203,6 +203,7 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Yuh', group: 'digital', basis: 'Swiss digital banking app (Swissquote)' },
   { name: 'IBK Industrial Bank', group: 'tier3', basis: 'South Korean state-owned SME bank', aliases: ['Industrial Bank of Korea', 'IBK'] },
   { name: 'Sh Suhyup Bank', group: 'tier3', basis: 'South Korean fisheries cooperative bank', aliases: ['Suhyup Bank'] },
+  { name: 'iM Bank', group: 'tier3', basis: 'South Korean commercial bank (formerly DGB Daegu Bank)', aliases: ['DGB Daegu Bank'] },
   { name: 'VR Bank Rhein Ahr Eifel', group: 'tier3', basis: 'German cooperative bank (Volksbank)', aliases: ['VR Bank RheinAhrEifel'] },
   { name: 'Dukhan Bank', group: 'tier3', basis: 'Qatari Islamic bank' },
   { name: 'Kotak Mahindra Bank', group: 'tier3', basis: 'Indian private-sector bank', aliases: ['Kotak'] },
