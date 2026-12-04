@@ -215,6 +215,7 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Wealthsimple', group: 'digital', basis: 'Canadian digital wealth and banking app' },
   { name: 'Novo', group: 'digital', basis: 'US small-business banking platform' },
   { name: 'MYbank', group: 'digital', basis: 'Chinese online bank (Ant Group)', aliases: ['MYBank'] },
+  { name: 'Up', group: 'digital', basis: 'Australian digital bank (Bendigo and Adelaide Bank)', aliases: ['Up Bank'] },
   { name: 'Bank of Cyprus', group: 'tier2', basis: 'Cypriot O-SII (Central Bank of Cyprus)' },
   { name: 'Northern Trust', group: 'tier2', basis: 'US large custody bank (Category II, Federal Reserve)' },
   { name: 'Kakao Pay Securities', group: 'tier3', basis: 'South Korean securities brokerage', aliases: ['KakaoPay Securities'] },
