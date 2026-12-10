@@ -1,7 +1,16 @@
 {
-  "run_id": "ca536235-7681-49e7-abc0-b163de5a21e3",
-  "generated_at": "2026-12-10T05:53:32.910Z",
+  "run_id": "61db347b-2d91-4a82-bc7e-82cbe750bee1",
+  "generated_at": "2026-12-10T19:54:03.859Z",
   "sources": [
+    {
+      "id": "capgemini_research",
+      "name": "Capgemini Research Institute",
+      "kind": "rss",
+      "ok": true,
+      "items": 10,
+      "kept": 4,
+      "sample": "When your biggest customer’s agent calls, can your operations keep up?"
+    },
     {
       "id": "mckinsey_insights",
       "name": "McKinsey Insights",
@@ -10,15 +19,6 @@
       "items": 50,
       "kept": 2,
       "sample": "Retail banking: Is remote advisory the key to keeping your customers?"
-    },
-    {
-      "id": "capgemini_research",
-      "name": "Capgemini Research Institute",
-      "kind": "rss",
-      "ok": true,
-      "items": 10,
-      "kept": 5,
-      "sample": "When your biggest customer’s agent calls, can your operations keep up?"
     },
     {
       "id": "fed_press",
@@ -39,13 +39,21 @@
       "sample": "Check the firm before you invest, FCA warns, as AI scams rise"
     },
     {
-      "id": "finma_news",
-      "name": "FINMA",
+      "id": "bankingdive",
+      "name": "Banking Dive",
       "kind": "rss",
       "ok": true,
-      "items": 50,
-      "kept": 1,
-      "sample": "Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope"
+      "items": 10,
+      "kept": 2,
+      "sample": "Waters warns regulators to ‘prioritize’ AI issues in finance"
+    },
+    {
+      "id": "fintechfutures",
+      "name": "FinTech Futures",
+      "kind": "rss",
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403 Forbidden (blocked — the publisher rejects automated requests)"
     },
     {
       "id": "ecb_press",
@@ -57,13 +65,22 @@
       "sample": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography"
     },
     {
-      "id": "bankingdive",
-      "name": "Banking Dive",
+      "id": "finanz_szene",
+      "name": "Finance Forward",
       "kind": "rss",
       "ok": true,
       "items": 10,
-      "kept": 2,
-      "sample": "Waters warns regulators to ‘prioritize’ AI issues in finance"
+      "kept": 0,
+      "sample": null
+    },
+    {
+      "id": "finma_news",
+      "name": "FINMA",
+      "kind": "rss",
+      "ok": true,
+      "items": 50,
+      "kept": 1,
+      "sample": "Artificial intelligence, cyber threats and mortgages: the risks under FINMA’s microscope"
     },
     {
       "id": "eba_news",
@@ -75,21 +92,22 @@
       "sample": null
     },
     {
-      "id": "finanz_szene",
-      "name": "Finance Forward",
+      "id": "finextra_ai",
+      "name": "Finextra — AI",
       "kind": "rss",
       "ok": true,
-      "items": 10,
-      "kept": 0,
-      "sample": null
+      "items": 48,
+      "kept": 11,
+      "sample": "JPMorgan creates AI lab to develop foundation models for financial markets"
     },
     {
-      "id": "fintechfutures",
-      "name": "FinTech Futures",
+      "id": "gnews_ai_banking_global",
+      "name": "Google News — AI in banking (global)",
       "kind": "rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP 403 Forbidden (blocked — the publisher rejects automated requests)"
+      "ok": true,
+      "items": 57,
+      "kept": 34,
+      "sample": "Principles for AI Agents Accessing Customers’ Bank Accounts"
     },
     {
       "id": "gnews_ai_financial_crime",
@@ -98,88 +116,52 @@
       "ok": true,
       "items": 35,
       "kept": 10,
-      "sample": "Fingerprint expands fraud detection for the age of AI-driven banking"
+      "sample": "Banks Put AI Fraud Detection to the Dollar Test"
     },
     {
       "id": "gnews_ai_wealth",
       "name": "Google News — AI in wealth and private banking",
       "kind": "rss",
       "ok": true,
-      "items": 46,
-      "kept": 12,
-      "sample": "Tysons AI wealth management firm plans hiring push with Va. support"
-    },
-    {
-      "id": "gnews_ai_banking_global",
-      "name": "Google News — AI in banking (global)",
-      "kind": "rss",
-      "ok": true,
-      "items": 53,
-      "kept": 30,
-      "sample": "Principles for AI Agents Accessing Customers’ Bank Accounts"
-    },
-    {
-      "id": "finextra_ai",
-      "name": "Finextra — AI",
-      "kind": "rss",
-      "ok": true,
-      "items": 48,
+      "items": 51,
       "kept": 14,
-      "sample": "JPMorgan creates AI lab to develop foundation models for financial markets"
-    },
-    {
-      "id": "gnews_ai_use_case",
-      "name": "Google News — banks deploying AI",
-      "kind": "rss",
-      "ok": true,
-      "items": 67,
-      "kept": 27,
-      "sample": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets"
-    },
-    {
-      "id": "finews_ch",
-      "name": "finews.ch",
-      "kind": "rss",
-      "ok": true,
-      "items": 15,
-      "kept": 1,
-      "sample": "Zürcher Fintech expandiert nach Deutschland"
+      "sample": "GSB Private selects WealthAi to deploy AI across wealth management business"
     },
     {
       "id": "gnews_ai_banking_regulation",
       "name": "Google News — AI banking regulation",
       "kind": "rss",
       "ok": true,
-      "items": 56,
-      "kept": 29,
+      "items": 58,
+      "kept": 34,
       "sample": "Principles for AI Agents Accessing Customers’ Bank Accounts"
     },
     {
-      "id": "gnews_ai_banking_de",
-      "name": "Google News — AI in banking (Germany)",
+      "id": "gnews_ai_use_case",
+      "name": "Google News — banks deploying AI",
       "kind": "rss",
       "ok": true,
-      "items": 48,
-      "kept": 7,
-      "sample": "NRW.BANK.Impuls KI: Bis zu 25.000 Euro Förderung für künstliche Intelligenz"
+      "items": 61,
+      "kept": 34,
+      "sample": "Backbase Closes 2026 With Kasisto Acquisition, Global Bank Launches and Top Analyst Recognition for Its AI-Native Banking OS."
     },
     {
       "id": "gnews_ai_banking_ch",
       "name": "Google News — AI in banking (Switzerland)",
       "kind": "rss",
       "ok": true,
-      "items": 59,
-      "kept": 7,
+      "items": 63,
+      "kept": 8,
       "sample": "NRW.BANK.Impuls KI: Bis zu 25.000 Euro Förderung für künstliche Intelligenz"
     },
     {
-      "id": "gnews_ai_banking_us",
-      "name": "Google News — AI in banking (US)",
+      "id": "gnews_ai_banking_de",
+      "name": "Google News — AI in banking (Germany)",
       "kind": "rss",
       "ok": true,
       "items": 49,
-      "kept": 25,
-      "sample": "Principles for AI Agents Accessing Customers’ Bank Accounts"
+      "kept": 7,
+      "sample": "NRW.BANK.Impuls KI: Bis zu 25.000 Euro Förderung für künstliche Intelligenz"
     },
     {
       "id": "gnews_global_private_banker",
@@ -194,9 +176,27 @@
       "name": "Google News — AI in banking (Singapore)",
       "kind": "rss",
       "ok": true,
-      "items": 56,
-      "kept": 31,
+      "items": 53,
+      "kept": 33,
       "sample": "AI here to stay despite tech bifurcation: OCBC chief Tan Teck Long"
+    },
+    {
+      "id": "gnews_ai_banking_uk",
+      "name": "Google News — AI in banking (UK)",
+      "kind": "rss",
+      "ok": true,
+      "items": 64,
+      "kept": 36,
+      "sample": "Ecole Polytechnique and Bank of America launch a research chair in artificial intelligence for finance"
+    },
+    {
+      "id": "finews_ch",
+      "name": "finews.ch",
+      "kind": "rss",
+      "ok": true,
+      "items": 15,
+      "kept": 0,
+      "sample": null
     },
     {
       "id": "gnews_private_banker_intl",
@@ -204,17 +204,17 @@
       "kind": "rss",
       "ok": true,
       "items": 100,
-      "kept": 20,
+      "kept": 21,
       "sample": "Sponsored: Onyx Bridge Wealth Group selects Mili as its AI Platform for Tax-Aware Wealth Management"
     },
     {
-      "id": "gnews_ai_banking_uk",
-      "name": "Google News — AI in banking (UK)",
+      "id": "gnews_ai_banking_us",
+      "name": "Google News — AI in banking (US)",
       "kind": "rss",
       "ok": true,
-      "items": 68,
-      "kept": 35,
-      "sample": "Ecole Polytechnique and Bank of America launch a research chair in artificial intelligence for finance"
+      "items": 47,
+      "kept": 26,
+      "sample": "Principles for AI Agents Accessing Customers’ Bank Accounts"
     },
     {
       "id": "gnews_wealthbriefing",
@@ -222,17 +222,17 @@
       "kind": "rss",
       "ok": true,
       "items": 100,
-      "kept": 16,
-      "sample": "Major Private Banks Seen Capping RM Hiring In 2027; AI To Fill The Gaps – Study"
+      "kept": 17,
+      "sample": "Mirabaud Cautious On AI; Upbeat On Fixed Income In 2027"
     },
     {
-      "id": "gnews_financecorner",
-      "name": "Google News — Finance Corner",
+      "id": "gnews_american_banker_ai",
+      "name": "Google News — American Banker (AI)",
       "kind": "rss",
       "ok": true,
-      "items": 1,
-      "kept": 0,
-      "sample": null
+      "items": 100,
+      "kept": 55,
+      "sample": "NYDFS digs deeper on agentic AI in financial services"
     },
     {
       "id": "gnews_wealthmanagement_com",
@@ -240,8 +240,17 @@
       "kind": "rss",
       "ok": true,
       "items": 100,
-      "kept": 23,
+      "kept": 22,
       "sample": "FINRA 2027 Report Targets Private Credit and AI Risks"
+    },
+    {
+      "id": "gnews_financecorner",
+      "name": "Google News — Finance Corner",
+      "kind": "rss",
+      "ok": true,
+      "items": 2,
+      "kept": 0,
+      "sample": null
     },
     {
       "id": "gnews_agefi",
@@ -250,24 +259,7 @@
       "ok": true,
       "items": 100,
       "kept": 4,
-      "sample": "Banques étrangères: le retard de la Suisse en IA inquiète"
-    },
-    {
-      "id": "gnews_american_banker_ai",
-      "name": "Google News — American Banker (AI)",
-      "kind": "rss",
-      "ok": true,
-      "items": 100,
-      "kept": 54,
-      "sample": "How JPMorgan is trying to keep agentic payments on point"
-    },
-    {
-      "id": "privatebankerinternational",
-      "name": "Private Banker International",
-      "kind": "rss",
-      "ok": false,
-      "items": 0,
-      "error": "fetch failed"
+      "sample": "Claude d’Anthropic à l’épreuve de la gestion de fortune"
     },
     {
       "id": "gnews_allnews_ch",
@@ -275,17 +267,16 @@
       "kind": "rss",
       "ok": true,
       "items": 100,
-      "kept": 3,
+      "kept": 4,
       "sample": "Est-ce que l’IA va permettre à des pirates de craquer tous les comptes bancaires?"
     },
     {
-      "id": "wealthmanagement_com",
-      "name": "WealthManagement.com",
+      "id": "privatebankerinternational",
+      "name": "Private Banker International",
       "kind": "rss",
-      "ok": true,
-      "items": 50,
-      "kept": 3,
-      "sample": "Morningstar Opens Research to Advisors Via Common AI Platforms"
+      "ok": false,
+      "items": 0,
+      "error": "HTTP 403 Forbidden (blocked — the publisher rejects automated requests)"
     },
     {
       "id": "allnews_ch",
@@ -295,6 +286,15 @@
       "items": 2,
       "kept": 0,
       "sample": null
+    },
+    {
+      "id": "wealthmanagement_com",
+      "name": "WealthManagement.com",
+      "kind": "rss",
+      "ok": true,
+      "items": 50,
+      "kept": 2,
+      "sample": "Morningstar Opens Research to Advisors Via Common AI Platforms"
     },
     {
       "id": "wealthbriefing",
@@ -313,57 +313,57 @@
       "error": "fetch failed"
     }
   ],
-  "rejected": 985,
+  "rejected": 969,
   "rejections": {
-    "total": 985,
+    "total": 969,
     "byReason": [
       {
         "reason": "no_ai_term",
-        "count": 550
+        "count": 532
       },
       {
         "reason": "no_banking_evidence",
-        "count": 398
+        "count": 396
       },
       {
         "reason": "ai_not_central",
-        "count": 18
+        "count": 20
       },
       {
         "reason": "market_commentary",
-        "count": 19
+        "count": 21
       }
     ],
     "bySource": [
       {
         "reason": "no_banking_evidence",
         "sourceName": "agefi.com",
-        "count": 79
+        "count": 78
       },
       {
         "reason": "no_banking_evidence",
         "sourceName": "allnews.ch",
-        "count": 73
+        "count": 72
       },
       {
         "reason": "no_ai_term",
         "sourceName": "Private Banker International",
-        "count": 71
+        "count": 70
       },
       {
         "reason": "no_banking_evidence",
         "sourceName": "Wealth Management",
-        "count": 61
+        "count": 62
       },
       {
         "reason": "no_ai_term",
         "sourceName": "Wealth Briefing",
-        "count": 56
+        "count": 54
       },
       {
         "reason": "no_ai_term",
         "sourceName": "WealthManagement.com",
-        "count": 44
+        "count": 45
       },
       {
         "reason": "no_ai_term",
@@ -373,17 +373,17 @@
       {
         "reason": "no_banking_evidence",
         "sourceName": "American Banker",
-        "count": 26
+        "count": 28
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Finextra — AI",
+        "count": 27
       },
       {
         "reason": "no_banking_evidence",
         "sourceName": "McKinsey Insights",
         "count": 26
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Finextra — AI",
-        "count": 25
       },
       {
         "reason": "no_banking_evidence",
@@ -408,7 +408,7 @@
       {
         "reason": "no_ai_term",
         "sourceName": "agefi.com",
-        "count": 17
+        "count": 18
       },
       {
         "reason": "no_ai_term",
@@ -417,13 +417,13 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "American Banker",
-        "count": 16
+        "sourceName": "Wealth Management",
+        "count": 14
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Wealth Management",
-        "count": 14
+        "sourceName": "American Banker",
+        "count": 13
       },
       {
         "reason": "no_ai_term",
@@ -433,12 +433,7 @@
       {
         "reason": "no_ai_term",
         "sourceName": "finews.ch",
-        "count": 12
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "FF News",
-        "count": 11
+        "count": 13
       },
       {
         "reason": "no_ai_term",
@@ -457,6 +452,16 @@
       },
       {
         "reason": "no_ai_term",
+        "sourceName": "FF News",
+        "count": 8
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "ad-hoc-news.de",
+        "count": 6
+      },
+      {
+        "reason": "no_ai_term",
         "sourceName": "Finance Forward",
         "count": 6
       },
@@ -466,24 +471,24 @@
         "count": 6
       },
       {
+        "reason": "no_banking_evidence",
+        "sourceName": "FF News",
+        "count": 6
+      },
+      {
         "reason": "no_ai_term",
-        "sourceName": "China Labour Bulletin",
+        "sourceName": "AktienCheck.de",
         "count": 5
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "FF News",
+        "sourceName": "Finextra — AI",
         "count": 5
       },
       {
-        "reason": "no_ai_term",
-        "sourceName": "ad-hoc-news.de",
-        "count": 4
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Wisevoter",
-        "count": 4
+        "reason": "market_commentary",
+        "sourceName": "Wealth Briefing",
+        "count": 5
       },
       {
         "reason": "no_banking_evidence",
@@ -497,12 +502,12 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "Unite.AI",
+        "sourceName": "Capgemini Research Institute",
         "count": 4
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "Wisevoter",
+        "sourceName": "Unite.AI",
         "count": 4
       },
       {
@@ -516,33 +521,13 @@
         "count": 4
       },
       {
-        "reason": "market_commentary",
-        "sourceName": "Wealth Briefing",
-        "count": 4
-      },
-      {
         "reason": "no_ai_term",
-        "sourceName": "Vietnam.vn",
+        "sourceName": "China Labour Bulletin",
         "count": 3
       },
       {
         "reason": "no_banking_evidence",
         "sourceName": "AktienCheck.de",
-        "count": 3
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Capgemini Research Institute",
-        "count": 3
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Finanzen.net",
-        "count": 3
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Finextra — AI",
         "count": 3
       },
       {
@@ -562,22 +547,32 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "AktienCheck.de",
+        "sourceName": "Azərtac",
         "count": 2
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Allnews",
+        "sourceName": "Börsen-Zeitung",
         "count": 2
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Bloomberg",
+        "sourceName": "Finance Corner",
         "count": 2
       },
       {
         "reason": "no_ai_term",
         "sourceName": "FONDS professionell",
+        "count": 2
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "FStech",
+        "count": 2
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Howl.Link",
         "count": 2
       },
       {
@@ -597,7 +592,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "The Modern Regulator",
+        "sourceName": "The Business Times",
         "count": 2
       },
       {
@@ -607,17 +602,32 @@
       },
       {
         "reason": "no_ai_term",
+        "sourceName": "Vietnam.vn",
+        "count": 2
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Watson",
+        "count": 2
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Wisevoter",
+        "count": 2
+      },
+      {
+        "reason": "no_ai_term",
         "sourceName": "WJLA",
         "count": 2
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "أراجيك - Arageek",
+        "sourceName": "매일경제",
         "count": 2
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "매일경제",
+        "sourceName": "파이낸셜뉴스",
         "count": 2
       },
       {
@@ -632,12 +642,7 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "finews.ch",
-        "count": 2
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "InvestmentNews",
+        "sourceName": "Finanzen.net",
         "count": 2
       },
       {
@@ -652,22 +657,22 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "The Paypers",
-        "count": 2
-      },
-      {
-        "reason": "no_banking_evidence",
         "sourceName": "Vietnam.vn",
         "count": 2
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "매일경제",
+        "sourceName": "Wisevoter",
         "count": 2
       },
       {
         "reason": "ai_not_central",
         "sourceName": "Capgemini Research Institute",
+        "count": 2
+      },
+      {
+        "reason": "ai_not_central",
+        "sourceName": "finews.ch",
         "count": 2
       },
       {
@@ -686,18 +691,13 @@
         "count": 2
       },
       {
-        "reason": "market_commentary",
-        "sourceName": "American Banker",
-        "count": 2
-      },
-      {
         "reason": "no_ai_term",
         "sourceName": "3News",
         "count": 1
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "AFR",
+        "sourceName": "abb-bank.az",
         "count": 1
       },
       {
@@ -707,7 +707,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "AlleyWatch",
+        "sourceName": "Allnews",
         "count": 1
       },
       {
@@ -717,12 +717,17 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Azərtac",
+        "sourceName": "BBC",
         "count": 1
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "BBC",
+        "sourceName": "Berliner Zeitung",
+        "count": 1
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Bloomberg",
         "count": 1
       },
       {
@@ -737,17 +742,17 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Börsen-Zeitung",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "Börsianer",
         "count": 1
       },
       {
         "reason": "no_ai_term",
         "sourceName": "Channel Eye",
+        "count": 1
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "Citywire",
         "count": 1
       },
       {
@@ -787,12 +792,12 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Digital Watch Observatory",
+        "sourceName": "DiePresse.com",
         "count": 1
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "EIN News",
+        "sourceName": "Digital Watch Observatory",
         "count": 1
       },
       {
@@ -802,32 +807,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Express Computer",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Finance Corner",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "FinanzBusiness",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "finews.com",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Finextra Research",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Finovate",
         "count": 1
       },
       {
@@ -837,17 +817,17 @@
       },
       {
         "reason": "no_ai_term",
+        "sourceName": "Fintech.ca |",
+        "count": 1
+      },
+      {
+        "reason": "no_ai_term",
         "sourceName": "Free Malaysia Today",
         "count": 1
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "FStech",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Howl.Link",
+        "sourceName": "Gulf News",
         "count": 1
       },
       {
@@ -857,42 +837,12 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "imTicker",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "IndexBox",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Informat.ro",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "infovaticana",
         "count": 1
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Kleine Zeitung",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "Kursiv Media",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Legal 500",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Limapagi",
         "count": 1
       },
       {
@@ -912,27 +862,17 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Morningstar",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Nau",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "New York Post",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "Newsbit.de",
         "count": 1
       },
       {
         "reason": "no_ai_term",
         "sourceName": "Newsdayonline",
+        "count": 1
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "newsroom.bnpparibasfortis.be",
         "count": 1
       },
       {
@@ -957,27 +897,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Professional Wealth Management",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "QA Financial",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "Reuters",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "S&P Global",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "Seeking Alpha",
         "count": 1
       },
       {
@@ -992,22 +912,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "TCI SUN Newspaper",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
         "sourceName": "Tech Build Africa",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "The Australia Today",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "The Business Times",
         "count": 1
       },
       {
@@ -1022,17 +927,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "The Globe and Mail",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "The Guardian",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "The Logic",
+        "sourceName": "The Modern Regulator",
         "count": 1
       },
       {
@@ -1042,7 +937,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "The Standard (HK)",
+        "sourceName": "The Senior",
         "count": 1
       },
       {
@@ -1058,6 +953,11 @@
       {
         "reason": "no_ai_term",
         "sourceName": "Top Magazin Frankfurt",
+        "count": 1
+      },
+      {
+        "reason": "no_ai_term",
+        "sourceName": "TysonsToday",
         "count": 1
       },
       {
@@ -1082,12 +982,7 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Watson",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "www.tmgm.com",
+        "sourceName": "VZ VermögensZentrum",
         "count": 1
       },
       {
@@ -1097,17 +992,12 @@
       },
       {
         "reason": "no_ai_term",
-        "sourceName": "Yahoo Finance Australia",
+        "sourceName": "أراجيك - Arageek",
         "count": 1
       },
       {
         "reason": "no_ai_term",
         "sourceName": "인사이트코리아",
-        "count": 1
-      },
-      {
-        "reason": "no_ai_term",
-        "sourceName": "파이낸셜뉴스",
         "count": 1
       },
       {
@@ -1132,12 +1022,32 @@
       },
       {
         "reason": "no_banking_evidence",
+        "sourceName": "autohaus.de",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
         "sourceName": "Bank of England",
         "count": 1
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "BigGo Finance",
+        "sourceName": "Bankenverband",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "BankInfoSecurity",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "Bankingnews",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "bfsi.economictimes.indiatimes.com",
         "count": 1
       },
       {
@@ -1148,21 +1058,6 @@
       {
         "reason": "no_banking_evidence",
         "sourceName": "Bloomberg.com",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Börsen-Zeitung",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Brief IA",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Business Insider",
         "count": 1
       },
       {
@@ -1187,7 +1082,17 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "DagangNews",
+        "sourceName": "Der Standard",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "DIE ZEIT",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "Digital Information World",
         "count": 1
       },
       {
@@ -1198,6 +1103,11 @@
       {
         "reason": "no_banking_evidence",
         "sourceName": "Dosya Haber",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "Dubai Eye 103.8",
         "count": 1
       },
       {
@@ -1222,6 +1132,11 @@
       },
       {
         "reason": "no_banking_evidence",
+        "sourceName": "Global Banking & Finance Review",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
         "sourceName": "Groupe BNP Paribas",
         "count": 1
       },
@@ -1237,12 +1152,7 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "Informat.ro",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "L'Unione Sarda",
+        "sourceName": "InvestmentNews",
         "count": 1
       },
       {
@@ -1282,22 +1192,17 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "Nau",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Open Banking Expo",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
         "sourceName": "Paperjam",
         "count": 1
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "Reporteri.net",
+        "sourceName": "Raiffeisenzeitung",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "Rediff.com",
         "count": 1
       },
       {
@@ -1308,6 +1213,11 @@
       {
         "reason": "no_banking_evidence",
         "sourceName": "SRF",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "Superpower Daily",
         "count": 1
       },
       {
@@ -1327,17 +1237,22 @@
       },
       {
         "reason": "no_banking_evidence",
+        "sourceName": "The Daily Star",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
         "sourceName": "The Dark Side Of The Boom",
         "count": 1
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "The Economic Times",
+        "sourceName": "The Paypers",
         "count": 1
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "The Hill",
+        "sourceName": "The Sun Malaysia",
         "count": 1
       },
       {
@@ -1347,17 +1262,12 @@
       },
       {
         "reason": "no_banking_evidence",
-        "sourceName": "UA.NEWS",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
-        "sourceName": "Weser Kurier",
-        "count": 1
-      },
-      {
-        "reason": "no_banking_evidence",
         "sourceName": "Судово-юридична газета",
+        "count": 1
+      },
+      {
+        "reason": "no_banking_evidence",
+        "sourceName": "매일경제",
         "count": 1
       },
       {
@@ -1372,7 +1282,22 @@
       },
       {
         "reason": "market_commentary",
-        "sourceName": "finews.ch",
+        "sourceName": "AktienCheck.de",
+        "count": 1
+      },
+      {
+        "reason": "market_commentary",
+        "sourceName": "American Banker",
+        "count": 1
+      },
+      {
+        "reason": "market_commentary",
+        "sourceName": "brutkasten",
+        "count": 1
+      },
+      {
+        "reason": "market_commentary",
+        "sourceName": "FF News",
         "count": 1
       },
       {
@@ -1382,17 +1307,17 @@
       },
       {
         "reason": "market_commentary",
-        "sourceName": "The Standard (HK)",
+        "sourceName": "JournalArta",
+        "count": 1
+      },
+      {
+        "reason": "market_commentary",
+        "sourceName": "MeinBezirk.at",
         "count": 1
       },
       {
         "reason": "market_commentary",
         "sourceName": "TradingView",
-        "count": 1
-      },
-      {
-        "reason": "market_commentary",
-        "sourceName": "WealthManagement.com",
         "count": 1
       },
       {
@@ -1421,7 +1346,7 @@
       },
       {
         "reason": "no_ai_term",
-        "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+        "title": "Corsair Capital Closes $380M Continuation Vehicle for Composition Wealth",
         "sourceName": "WealthManagement.com",
         "detail": ""
       },
@@ -1433,13 +1358,13 @@
       },
       {
         "reason": "no_ai_term",
-        "title": "ClearBank agrees Inmar Services acquisition for US push",
+        "title": "PayPal brings BNPL options to Apple Pay",
         "sourceName": "Finextra — AI",
         "detail": ""
       },
       {
         "reason": "no_banking_evidence",
-        "title": "Les inquiétudes sur la rentabilité de l’IA et les déboires de Nvidia pèsent sur les Bourses asiatiques",
+        "title": "Le réseau électrique dessine la carte de l'IA",
         "sourceName": "agefi.com",
         "detail": ""
       },
@@ -1457,7 +1382,7 @@
       },
       {
         "reason": "no_banking_evidence",
-        "title": "BankThink Customers don’t want AI advisors; they want tools that solve problems",
+        "title": "Title : 2026 in review: AI, fraud, and the future of account opening",
         "sourceName": "American Banker",
         "detail": ""
       },
@@ -1487,27 +1412,27 @@
       },
       {
         "reason": "ai_not_central",
+        "title": "Vermögensverwalter erschliesst mit neuer Finma-Lizenz neue Anlagewelten",
+        "sourceName": "finews.ch",
+        "detail": "intensity 8 < 30"
+      },
+      {
+        "reason": "ai_not_central",
         "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
         "sourceName": "McKinsey Insights",
         "detail": "intensity 8 < 30"
       },
       {
-        "reason": "ai_not_central",
-        "title": "Financial capability in a digital age",
-        "sourceName": "UK Financial Conduct Authority",
-        "detail": "intensity 8 < 30"
-      },
-      {
         "reason": "market_commentary",
-        "title": "How Do Affluent, HNW Investors View AI? – HSBC Provides Some Answers",
+        "title": "Edmond de Rothschild, Indosuez Constructive On Bonds, AI Equities In 2027",
         "sourceName": "Wealth Briefing",
-        "detail": "investors"
+        "detail": "equities"
       },
       {
         "reason": "market_commentary",
-        "title": "From financial planning to stock picking, how AI is reshaping wealth management",
+        "title": "Global investors overlooking AI counter-risks; banking safety, deeptech R&D critical: Uday Kotak",
         "sourceName": "The Economic Times",
-        "detail": "stock"
+        "detail": "investors"
       },
       {
         "reason": "market_commentary",
@@ -1517,135 +1442,47 @@
       },
       {
         "reason": "market_commentary",
-        "title": "How the Nvidia scandal threatens financial services’ AI boom",
-        "sourceName": "American Banker",
-        "detail": "ai boom, nvidia"
+        "title": "Relx Aktie: Deutsche Bank hebt das Kursziel auf 39,60 Pfund – der Datenkonzern als Gewinner im KI-Zeitalter",
+        "sourceName": "AktienCheck.de",
+        "detail": "aktie, kursziel"
       },
       {
         "reason": "market_commentary",
-        "title": "Zürcher Fintech expandiert nach Deutschland",
-        "sourceName": "finews.ch",
-        "detail": "big tech"
+        "title": "How the Nvidia scandal threatens financial services’ AI boom",
+        "sourceName": "American Banker",
+        "detail": "ai boom, nvidia"
       }
     ]
   },
   "articles": [
     {
-      "id": "f2ed73b8b01dd48d2bb3847b51a52ddd",
-      "url": "https://capgemini.com/smarter-insurance-through-human-ai-collaboration",
-      "title": "Smarter insurance through human-AI collaboration",
-      "summary": null,
-      "source": "Capgemini Research Institute",
-      "publisher_kind": "consultancy",
-      "published_at": "2026-11-04T13:08:48.000Z",
-      "relevance": 79.7,
-      "ai_intensity": 89,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "banking_area:investment_banking",
-        "banking_area:operations",
-        "banking_area:marketing_sales",
-        "use_case:customer_service",
-        "ai_type:agentic_ai",
-        "l1_process:p05_relationship_servicing_engagement"
-      ]
-    },
-    {
-      "id": "4f165ea66d3c16154f5e9a11e4ff85a5",
-      "url": "https://bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857",
-      "title": "Waters warns regulators to ‘prioritize’ AI issues in finance",
-      "summary": "Citing recent disruptions at banks, the long-serving lawmaker wants agencies to &ldquo;refocus&rdquo; and identify emerging threats when the Financial Stability Oversight Council meets Thursday.",
-      "source": "Banking Dive",
+      "id": "0c8220b65b94a76dc2011a735fb6ad05",
+      "url": "https://finextra.com/pressarticle/111936/td-bank-names-jason-cowles-chief-ai-officer",
+      "title": "TD Bank names Jason Cowles chief AI officer",
+      "summary": "TD Bank Group (\"TD\" or the \"Bank\") today announced the appointment of Jason Cowles as Chief AI Officer, effective January 4, 2027. In this role, Jason will lead TD's enterprise AI strategy and further accelerate the responsible adoption of AI across the Bank.",
+      "source": "Finextra — AI",
       "publisher_kind": "media",
-      "published_at": "2026-12-09T18:41:49.000Z",
-      "relevance": 89,
-      "ai_intensity": 79,
-      "maturity": "research",
-      "maturity_evidence": "analysis",
-      "tags": [
-        "region:usa_north_america",
-        "region:uk",
-        "banking_area:risk_compliance",
-        "banking_area:corporate_institutional",
-        "banking_area:investment_banking",
-        "bank_category:central_bank_regulator",
-        "bank_category:retail_bank",
-        "ai_type:agentic_ai",
-        "l1_process:p29_regulatory_compliance_change"
-      ]
-    },
-    {
-      "id": "d6ffed2e3d3e3a8a4637d7c2b87ff121",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMjlKdFIzODNGc0VwSFhGbVg2ZGJBMFpkdWpxWW9LWGJfZ2lrc1Z1T3kyM1Q4NURyUWNJeE1ITFlQMExqWklFYmMxdEo2d3NCRGVhMFBCTk91U09Td25laXFHY0F6OUE5Rkg0emJZUmF3SVQxZVlVVDMtSEVOSkR1Wl9mRVRHSWMwbEVYZnhqckhEa05jQ0FMUEFua09NdUpydEZfc3NlM3RHeDhxa3kzVzAzRFFnaTRqS3I2S2puWkVNRXFf?oc=5",
-      "title": "Kiwibank CEO: Banks are facing an AI 'arms race' against cyber attacks",
-      "summary": null,
-      "source": "Interest.co.nz",
-      "publisher_kind": "media",
-      "published_at": "2026-12-10T00:03:00.000Z",
-      "relevance": 48,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:singapore_apac",
-        "region:global",
-        "banking_area:it_infrastructure"
-      ]
-    },
-    {
-      "id": "0ec1e95e21213cfcf05dda0e0ca57b45",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVdKZ3F1SGMtS21maGNSODB1ejJ1MGNsYkVRS0xDMTVIOWNoSnlpVDNzV0cwa1hRakNjbDJ2UFAySHRyZ0RqMjNKalJtVloyQzdDbjdMUGdBdnJaUTdkM2l5RFZpZXEyVU1KQnhNZlpJS0MzbW1ZMGU2ekIyV1VLUDlJRV9oMW5jNlpOR1JWTWFXR1hsWXNmbQ?oc=5",
-      "title": "Ho Chi Minh City University of Banking integrates AI and data technology into the core of its training programs.",
-      "summary": null,
-      "source": "Vietnam.vn",
-      "publisher_kind": "media",
-      "published_at": "2026-12-10T01:40:37.000Z",
+      "published_at": "2026-12-10T14:50:00.000Z",
       "relevance": 28,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
-      "tags": [
-        "region:global"
-      ]
+      "tags": []
     },
     {
-      "id": "638dec7ed3d3814f0448ee600eb1e7b5",
-      "url": "https://finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets",
-      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
-      "summary": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes.",
+      "id": "706d4ee7972a867a058d5fc2c8f971ed",
+      "url": "https://finextra.com/pressarticle/111937/databricks-launches--genie-for-financial-services",
+      "title": "Databricks launches Genie for Financial Services",
+      "summary": "Databricks, the Data and AI company, today launched Genie for Financial Services, the first offering in Genie for Industries, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.",
       "source": "Finextra — AI",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T00:01:00.000Z",
-      "relevance": 39,
-      "ai_intensity": 71,
-      "maturity": "unknown",
+      "published_at": "2026-12-10T15:37:00.000Z",
+      "relevance": 50,
+      "ai_intensity": 56,
+      "maturity": "announced",
       "maturity_evidence": null,
       "tags": [
-        "region:usa_north_america",
-        "ai_type:generative_ai",
-        "l1_process:p35_technology_platform_engineering"
-      ]
-    },
-    {
-      "id": "a7cc5856d13a8a33264278b55e3adea8",
-      "url": "https://finextra.com/pressarticle/111919/jack-henry-introduces-ai-assisted-sar-narratives-in-financial-crimes-defender",
-      "title": "Jack Henry introduces AI-assisted SAR narratives in Financial Crimes Defender",
-      "summary": "Jack Henry (Nasdaq: JKHY) announced today the introduction of AI-assisted Suspicious Activity Report (SAR) narratives in Jack Henry Financial Crimes Defender, helping banks and credit unions reduce the manual work involved in preparing SARs while keeping financial crimes professionals in control of the review and filing process.",
-      "source": "Finextra — AI",
-      "publisher_kind": "media",
-      "published_at": "2026-12-09T19:16:00.000Z",
-      "relevance": 66,
-      "ai_intensity": 69,
-      "maturity": "in_production",
-      "maturity_evidence": "introduces",
-      "tags": [
-        "banking_area:risk_compliance",
-        "bank_category:infrastructure_provider",
-        "bank_category:retail_bank",
-        "use_case:fraud_aml",
-        "l1_process:p23_financial_crime_aml_kyc",
-        "l1_process:p13_lending_credit_solutions"
+        "banking_area:investment_banking"
       ]
     },
     {
@@ -1722,13 +1559,119 @@
       ]
     },
     {
-      "id": "9ec5bd4655799af9ed2f7d2659209be9",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnltWDk4TmJoRnZacG9HMTB1OENBR0tUdzlGQlhUWU9hdUcwMGtIekViN3Z5VldCRjdnUWNsbTE5TkJXUTBNT19iSFpGdkhxT1R3LWVZRlBZRndyYmc4dklXWEppT2x2b1V5cjZ1UFo5QnU2aVV4UTRaT0tBbW9ORXg0c2o?oc=5",
-      "title": "Standard Bank Deploys AI to Route Calls and Assist Staff on Phone Lines",
+      "id": "18ac5cd4ebf700661f621933c3bdb76a",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlOa1ZpSHlHZ0pxVExyLTlERDNGWmhsMk4tazRBeW41dnVST2h3TkRxcUJ6YTN0V3gya2FPcjZCb21yYlRpNktxTVFoYkdHWkZtQkx4YlpjeHZlX3lNblNHX1JFWmRia3JPOTBPSi05bFFYRW9fY05QSkVidzliZXNLLTRVMVE4dWtZeGl4YUprby1YM3pjNWttM0F1c0h4NGYtTHRJUmRSWGk1VndBQzR5ZjRYblFQS09sLTJjSUN3d29YTlpZUnlNaFpSWUxD?oc=5",
+      "title": "Murat Kalkan (BBVA): “Being the customer’s primary bank will become increasingly important in the AI era”",
       "summary": null,
-      "source": "Wisevoter",
+      "source": "BBVA",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T04:13:00.000Z",
+      "published_at": "2026-12-10T04:41:51.000Z",
+      "relevance": 35,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:eu",
+        "region:global"
+      ]
+    },
+    {
+      "id": "44748b3092c85a61117f58479898e85f",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjFRVEVZdXFpM3JsNTVDaVI2cHNpUTNldVZvckloaTBUYW1DV1ZacFRBRkc4RmVuSHhzREp3V2ZjWE9aZ25pZFd2OEhmUlE5UGdiSzZZb1czdGpGbUM0cUgtY2xCeENKQm5WUmJsYlF2b25lNW5SWjMwQ2FQeVpxaU9qUnFSY2FBSXJ6NjVzdUVhNkxaNDE4c00wbnFwWlp1bEpzSHkwQVFXQ0txZWNF?oc=5",
+      "title": "Redefining Banking Through Artificial Intelligence",
+      "summary": null,
+      "source": "Deloitte",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T07:36:05.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
+      ]
+    },
+    {
+      "id": "aa3b951623ada47c36eb9c47c1ef3681",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkhORlJsaUtGYnRoOTl1cXZ0ZU91WUNwQ0F1V3lKVHJrODVZQVA3amw1bFh0UldSR3VodTltV0U5ZDRMNDhKR1N1R1RBNUlEeFNteks1TXZJdDBwaGtzcEVheUlUdmJYaHo0ejZUU05mTEREaVJrVzMwZmQxdHVXeXpn?oc=5",
+      "title": "Which bank jobs are most at risk from AI?",
+      "summary": null,
+      "source": "American Banker",
+      "publisher_kind": "media",
+      "published_at": "2026-12-09T19:41:40.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
+      ]
+    },
+    {
+      "id": "30cb0cdbf7264cbfc80186d4f356f155",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0xVOTJnbklBVU9kRFpVS201UHRaZk95QzFNM3Jwbm5vY1h0ZG4xTW5rSDM0bDBRTEt5TEhCOVBQdEx5Sks4aVRlQnhJeklpYnNHSlUxZUFfSzhscWx0dlk1bVRrVFIzaDVGREZSZFhFZkJwcm5ZRDdZY05kSjg4TkpLMUxtNzdZWmt3VC1IaEZITWhINnRNcnF5emRwdlFqRG5hTXoyRmQ?oc=5",
+      "title": "DIB partners Microsoft, HCLTech to accelerate banking AI",
+      "summary": null,
+      "source": "internationalfinance.com",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T15:37:21.000Z",
+      "relevance": 60,
+      "ai_intensity": 90,
+      "maturity": "pilot",
+      "maturity_evidence": "testing",
+      "tags": [
+        "region:middle_east",
+        "region:global",
+        "banking_area:risk_compliance",
+        "banking_area:operations",
+        "ai_type:machine_learning",
+        "l1_process:p05_relationship_servicing_engagement"
+      ]
+    },
+    {
+      "id": "c67df0c7c6800f3a45b91b5a956b6971",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb1ZoNGk2TUgzTW01Umc5LUlyNXZQRzM1Z2oxdHZ4cjFlX21BLWYtajEtamIwUzRkbVphcmMxUFBja1hGR0xNRXN3ZlotNG16Q3BWOE9YU1dPd1Bnd2ZDRG1RVWZZVEhHazVfUlZUX01SYjhkM0tJc2dsZk5VTDVka0V4TkV5M09LQnpDQWF1c05hWjZWY2tubjdtalJBZDh5RVFKTXBRMElkWUVld0gweEQ3ZGRfRzN6dE1KQjRQTWwyWXh0QjMtb3FidTZsa19YS0lRNjI3UjJqSUpqeThaVlJaeU5LWFZGc1JfbFhqOHRTZ216dmUxZ9IB8gFBVV95cUxQMzIyWWxhUUJoYzRHN2l3OXNVQzJ1c3c5LW9lOUgwLUhRb2RIblVUTmRyamtvUVpCRkNtUHFpZkRGSlRTTGpTVUg0UXVMZGZFMlRNNFN1NDNvU2xWaVFKNXBvQUlBMlUxY0FYTWdUT0FGMEZXaC1BMDVEdFNYX2F2SDhxbjMzOThQS2hFV2E4djdOV0dwQmI3S1JoRGJQeUxFS05aYjRXeXhQV1JuMzdpWmlMOUNZN3lCQUUzYnMtZ2t3UTc4djE1OExiV2tXMWl4UjktN3JVUURidHdsdG5vdnNReVFiUTlWeUJsSzNuSjh6UQ?oc=5",
+      "title": "RBI seeks human oversight, kill switches as lenders embrace Artificial Intelligence",
+      "summary": null,
+      "source": "The Economic Times",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T11:22:59.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p37_ai_governance_responsible",
+        "region:global"
+      ]
+    },
+    {
+      "id": "e5ce74145cfb14ef58109d3d8dc1ea8b",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMTlmSW9OMmZUMFRZT080WHRFYWgydnVnTlZoT0xzRWgxejJyOWNHN1c3MGZmZE5zTXpnOGZvUzJnY2hvQWhWN3RrMEV6OHUyVWR0WGpVTkRDeUNvLTd2THhzbWZOLWRuY1pRRjN3Z09DMGJHNUlwS1g5SERIUlpDYkNFSVU0ck5zYmVQMw?oc=5",
+      "title": "AI Office, Central Bank of UAE announce winners of first generative AI commemorative coin design challenge",
+      "summary": null,
+      "source": "www.wam.ae",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T10:38:53.000Z",
+      "relevance": 45,
+      "ai_intensity": 71,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:middle_east",
+        "bank_category:central_bank_regulator",
+        "ai_type:generative_ai",
+        "region:global"
+      ]
+    },
+    {
+      "id": "9429bc890c14989e78c749a65dafe0f5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmNtRWU2ZVBkME1wRkRpNjJSSENyUkJPRW55RU5NS3ktLWV4SS1mSUthaU10OF80WG4wc3I5RmZNTjlYa0ZNWm15OFNWLUhRNW9tWktINFI1alF0ejNRRXpuVFZJVUhMUzJjSllNUDVHemEtM0hMZU43ekxYTl81cTlWS29scDVDMEEyckllLVVQQjZQVVVZT2lRczBBZEs3RDl0TXpoSEJ5S2Y3eXpXQjQtQlVfcXFkdmVV?oc=5",
+      "title": "Twenty7tec introduces AI bank statement scanning function",
+      "summary": null,
+      "source": "Mortgage Solutions",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T10:40:10.000Z",
       "relevance": 28,
       "ai_intensity": 48,
       "maturity": "announced",
@@ -1738,111 +1681,336 @@
       ]
     },
     {
-      "id": "30b3ee164842b4787173f4f8315c7523",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzE3UnRSMDFsMlNFREpSQ3ZzY3U0cXpiQlBicjJjYU5UOVQzMUlaZUw4dVJ4cllTSjJBU0tIVzlDdDkxMmFFNjZiN0czWktKQm9ZQkg1RFZDV0JDMEt2N3RYWmM4cXJONDQxazNRdXRxVGhqU0hmb3hpRVItQ29rR2p4MWdrYUN1eWtBTC16OUpBWExxWnNGbGVUQURqdjFaZVA0dV9MSHc4OFJQR24zcUN1MGVUZw?oc=5",
-      "title": "AI Risk Management Takes Center Stage in OCC's New Supervisory Framework",
+      "id": "1874724723827d55fe2823aa0fa5a318",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2JMRXIyUWo0Zk1pM2JDRFZra09FdUFVcTcyb0ZENWxhQVhjSlAxWGlXanJ0LThDa0ZNVkpKVUthMnJKYlE2Rk0zelB0SE5RdmhSX0FQLW5yRXNfVHRiNG05SWhsZC0xckhxMmloQ292c2xhLUZOdFc3RWl2WjVaclkzZFEzdllfVVd3U0dIaUFya1o1?oc=5",
+      "title": "Jack Henry bets on AI to ease banks’ SAR compliance load",
       "summary": null,
-      "source": "Clark Hill",
+      "source": "FinTech Global",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T00:19:45.000Z",
-      "relevance": 35,
+      "published_at": "2026-12-10T08:08:31.000Z",
+      "relevance": 47,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
       "tags": [
-        "region:usa_north_america",
         "banking_area:risk_compliance",
-        "bank_category:central_bank_regulator",
+        "bank_category:infrastructure_provider",
         "l1_process:p29_regulatory_compliance_change",
         "region:global"
       ]
     },
     {
-      "id": "6a1c13c1fa73e0c759aa55945bacc077",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIOUE1MHYxVU16eW9pUWJsOHp3RHU2eFJjSDQtOHpsVkxBZkJKR3I4YVZuc3kzcUdjUTRHdHNXMzlWY2NzX3BQX25mR3huMXhBR2pzWkVwdXJmTzU3akRJY0U3VWk2Tzg3SWE1NDJvakx6cUdQTkd5V2NZdkc?oc=5",
-      "title": "Maxine Waters urges regulators to act on unauthorized AI agents in bank accounts",
+      "id": "ff298af48d9d0e097edcda9e2314f301",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOenlTdnBOZXVhanBXUUlJclBxSHU5U2lpb0tLbXFPMm5ZSW9yZHhYRk9RUkV5cDdQbDR6QV9nb09iODMyU1NfM3V2cmZpNzE4SWMzQnZETVRCUm9PRmsxQU0yLVdqbm12MElqSFJfV0NnQXMtR18tMXBfcEtDSlplcl9GbHdmWTYtNWNHTERhbVB4MWI2SkZKTUdDOUJTeEhmWGpfc0JZbjFHejd5V3NPM0hHZl8?oc=5",
+      "title": "GSB Private selects WealthAi to deploy AI across wealth management business",
       "summary": null,
-      "source": "Crypto Briefing",
+      "source": "IBS Intelligence",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T00:31:27.000Z",
-      "relevance": 81,
-      "ai_intensity": 79,
+      "published_at": "2026-12-10T11:41:20.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
       "tags": [
-        "region:usa_north_america",
-        "banking_area:retail_banking",
-        "banking_area:corporate_institutional",
-        "banking_area:it_infrastructure",
-        "bank_category:central_bank_regulator",
-        "ai_type:agentic_ai",
-        "l1_process:p29_regulatory_compliance_change"
-      ]
-    },
-    {
-      "id": "0444bd57e3d77a05290a57d98f2ed6cd",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zV1RILUtCd19MaUNTdjVqMUNJeExZMEExZXMyX0pXZ0ZDV082WWhNNUFFWGtBYzRxbmdhY2hOWDVJV0MxcHZ4a2hKbkYyaGtvRWI4Sm83TQ?oc=5",
-      "title": "RBI Highlights Risks of Agentic AI in Banking, Urges Stronger Safeguards",
-      "summary": null,
-      "source": "OECD AI Policy Observatory",
-      "publisher_kind": "media",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "relevance": 38,
-      "ai_intensity": 71,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "ai_type:agentic_ai",
+        "banking_area:private_wealth",
         "region:global"
       ]
     },
     {
-      "id": "72443ca08bb0a2211769792433d7521a",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSDhBeFpHeEdkeDZybU9halJtNnlPWnNCdFNIR2pqZ0MzbWRrOWs3ZnFMT3dsaWdNVFlPQ2JWaWJiaGpTOHpEazlLTk1SM0l5UFZaTW91YnZ3NjA1cUFvT2NvTWFpS1JIR2lmbW1URTlmZGE4QzR1RGZGaGlyX1pSUHNXSlgybDZOMG5EbVA0UDlzWE1XNEozRUx1R0tlc3JESVZVZVlQdkprdTUteWlHWjZiRjRFVjcwNVFYbTk2ZTdWQm85eGpCV1p1VURBNHB5T1o3YjlxZ2lJa0VPV3hEVEg5NUtCZGtUR082NHJ3bTk1am4yNWJzMFRXSGxFMXBwLUV2NnRoTmhVSHBJM2diOTRnaDVmX2ZLUHVyZlNGQVM1NVBVNm9MckozazlGd9IBswJBVV95cUxNQTJQR211Z2hyTUNMWURoZkhNZU14Zk9MYmZfSG5yNW9OUF9OeWxPTUlmVDY5QzBxTVNZWFRxWHdYMUdtYV9HVFpYZ1ZuVXJlT2o4b2RJVXVVZlE5UTNxWmN5a3VEbnJsOU1pemhHY283ODBFdE5iQzJ4TktvMjBaRkF5UmYxcUNFc0VxQmY1ZGMzeXdWNlkybDBsa1Z1b0xfdHZxOEUwTlZNd1RBOHNUOXBhOUpDT0xwc1Z1N3dMOUtyUEJqQWlrMzJLYXRQcVl5NVdJb2FJRkxJdFpJZzdrWlVkR2pwOXFKbXJISWRJVHFvakdXVExWUjBvcFpwTmpZRFluS190X2g4WnRYbjktZEpwdGVXUVNodlY0THQwOElkX3ZpYU9yRlZkbWh4djVRdFQ0?oc=5",
-      "title": "RBI's new AI rules: Inside India's counter to rogue agents in banks",
+      "id": "b24adf86f5da4f2dc5e61ab7b484ec4b",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44NzltYlIxQ0tRQndiOU5ub1NKci13aU5XS2J2ZEREeDFnS3VaZEFobDJqcUllc2xFeVJiYlhuVGkwbGRkX2dpQy1VYWNCVktnQVg0VGxmUS0?oc=5",
+      "title": "NH Investment & Securities Expands Its Dedicated AI Organization... 2027 Organizational Restructuring and Executive Appointments",
       "summary": null,
-      "source": "The Economic Times",
+      "source": "파이낸셜뉴스",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T03:09:52.000Z",
+      "published_at": "2026-12-10T08:34:38.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:investment_banking",
+        "l1_process:p34_strategy_operating_model_change",
+        "region:global"
+      ]
+    },
+    {
+      "id": "e78828115c3ffca4b6e523238591c93a",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRU1RXzI0U1lGUU0wbHZURV96b19tZXptbjFJaFNDUE9ZOE1mbHY0TkhNTHNPb0g3dGVSRE1WMnM0SmRXWDV6OXhfS0YxMDJSOVJWeF9BY2prQ0ZyTExIRm9XS010ajdhbDRLNWlEYldlM3QxR0dXN3B2bmxMaEh5YkJhM0pBMGs3RXc?oc=5",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "summary": null,
+      "source": "European Central Bank",
+      "publisher_kind": "media",
+      "published_at": "2026-12-09T17:35:27.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
+      ]
+    },
+    {
+      "id": "68781be4cd69d8d23422a12604642a00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjB3ZWs2Z3VLanBPSFI5QndwSzEyTURWVWVObWpsRU0zMXhSTlJPenZFX1dER3hpdGhncnNXTmUteWJhSE12MmpjV0lIMEQxTzNocmJhVWJzVVZnREs3NHNwRXlfcDQ1UmloX0tFSm84eWt0SldWcEV1OGxCcUFIZnVpNkNSTGZB?oc=5",
+      "title": "RBI asks banks to explain decisions influenced by AI",
+      "summary": null,
+      "source": "PRESS Insider",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T15:30:00.000Z",
       "relevance": 34,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
       "tags": [
         "region:singapore_apac",
+        "region:usa_north_america",
+        "region:middle_east",
+        "banking_area:operations"
+      ]
+    },
+    {
+      "id": "2822eb28cbfb413f1f9d70d4e1bf13e9",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa1lEN2k4T1RSRW53bXlrbHVyOHFyVnJiOGhVdVZKbFhYRFdJVXlOTkJ5M2NKU0hCT0FVUkNDeTUxUl96TzV2TWZYZnZ0cEl5b3R5SVcwVElkRUMtMlNfMmI5LWtFM3dTWlJmZFN0OUVOTzVOYTE2M0lPcjdMdF8wVTdGc1F4bS15a1prZDcwdF9MRW11OGt3MUo2ejRTRjJQc19IMjhMVDNVT2V1anhzZ1NTbGZFZm9oOHdMWVdrODZRai02UlVhaEp2R2VWOEVCekFpVDJYaW9vTGMwOTlJV1ZR?oc=5",
+      "title": "RBI asks banks to disclose AI interactions, explain decisions influenced by technology",
+      "summary": null,
+      "source": "TradingView",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T11:25:03.000Z",
+      "relevance": 34,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
         "region:global"
       ]
     },
     {
-      "id": "8fe07018e36fb5ee7a4d241fc8720386",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGtRRFZTSjh4eVpYby1WTWtta1ZwZjQ1TElLTl9MX0g2WDUzNmlkLTQ0VG5vYnU2U2JQNUN3eFhEbkY5VTl3RWJBX3FLUDdWbDNMbHh5dlk3WTdjX004Y3dudXB1QWVrbUFrcWRZbnJRTXM5ZVN3eEdlZk1IOUc3TlUxRVc3TUd6VkkzdHJtRUotMlhoZVU0eQ?oc=5",
-      "title": "Die Ho Chi Minh City University of Banking integriert KI und Datentechnologie in den Kern ihrer Ausbildungsprogramme.",
+      "id": "aa6a6cc619b95a79d5c1f380712b88ed",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWVVMGJFZVM5RDU2WjY3dF9Kb1BuSzJoZHgyV2lpTkw2dG5zM3lEUjh5SEJMSjlFeWRranFUelZ2d1MzSk9NbjZYVjZ4bXpiaFZydFZCcXEtS2Radzk4N0E3aVBMMnNBN0hXWnBzWEU3dkwwbzdnNkFxTmZsLWlUZjdQQjJyQXZ2ZWxBOFFDNA?oc=5",
+      "title": "AI minister advises Brits to hold multiple bank accounts against cyber disruption",
       "summary": null,
-      "source": "Vietnam.vn",
+      "source": "FStech",
       "publisher_kind": "media",
-      "published_at": "2026-12-10T01:25:47.000Z",
-      "relevance": 28,
+      "published_at": "2026-12-03T09:01:01.000Z",
+      "relevance": 25.8,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
       "tags": [
-        "region:germany_dach"
+        "region:global"
       ]
     },
     {
-      "id": "aed1c247f7b7519b42d84d58071ebcac",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHR6azlVSGJySFpmb2NjMjQ0VnM0TXJsYXo3UTRfZ0RaXzZPem9XNlJtRDdiaDZVRl9MYzJ5U1FIYjJoQTdRbzNqejBmODFNWGRjbTgtTDB5bUZ6OTJMSGowLTJtSEJLRzdtSFhtZUIydEpDdGd4ck9mTDkyUTdnTzVIbFNuVjZkS3pQQ0tDeGJYbk5URG1PbUtjSngyRXl2WUFaV1NpOUNiRV9WLXFNNA?oc=5",
-      "title": "Prime Bank, Ostad launch AI courses for Neera customers",
+      "id": "70e97441405a67dc77045439a19061a5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm5iN0ppU1FXemJqeE1PbFdMWUVPM0pqR0dDRWdVSk9td2hhS1NFWWJoMFdoSV9YN0o5Sml5WlpocjQzMHcxY3hxVHpmRmd4ZzFRY2tWbl9rcmxLNW1PVzhSUzZOTlBoYUpNZzVYWDdFaFZQT0NvbHV6STUwODNSdEVZQzM0R2twNzNsb2ozSGhLSGlZcklGOWdmbGUtYXhzdTh4NDVXYy1YVmdXR0ltTnc5OExpVm9rQ1RTRG1pLXJZRm5ZSXU00gHMAUFVX3lxTE5rc1lCQlU3c21rMWplUTVoQmZhYThPSUhIOU5tLXMyaVN2U2hoZFZjQk1MNHM5azJSNEZqZ0FPOG5oXzdXQXpTc3UyaHY3bzkxUEp6ejZCVEZkczlWUUdJUER1NENoZ0xKZXlPSkVZVlRIX1pSTDFNblRuTGpJQldKcjhyMXh3Y25OcFUyMlRQY0x0ZlBlbEtPMTlETlRFWU8yMVVXTjVxWGp2ZUNnckQyTV9YdWpfaG41NzlLS1IxZlJEZXhDVVdicXVQTA?oc=5",
+      "title": "RBI sets 7 principles for AI use in finance. What do they mean to you?",
       "summary": null,
-      "source": "New Age BD",
+      "source": "India Today",
       "publisher_kind": "media",
-      "published_at": "2026-12-09T18:00:00.000Z",
+      "published_at": "2026-12-10T12:08:25.000Z",
       "relevance": 28,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
       "tags": [
-        "region:usa_north_america"
+        "region:global"
+      ]
+    },
+    {
+      "id": "a8e70db07bf72aacf1d23fa95412b04a",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGZVRDF1a1NnN2NWaVlITS0zQlFrd3E0eTJrZEJRajRIdkJiRkd4ODBJNjFuY3dRdVJyeTZtQ0djaDAtQmVvTS0wdThNa2phSjE5dzZLMXIyUlphZmZ2bzJrWnd5REdSVm1fOWJLczRmLU9VNHFWSHFxeWN2Rl9JRzhKNlh3ZW81MFZmaXZaSUNkSDVLdWZlVFE5NEtRMUQzOGNCOGdta2FfT2xGa0p0N01QY0J0LWhkRmtUaW5LMHRWMmtvWlQxb1dVUV9RQmhsVGl0bE530gHcAUFVX3lxTE03aHJBZlFjRzJiTElxZ0lZSTBPTGphcUVSVnhfZUQzVGlUcDg2N1pwSFQwN2w4VGVlVWx1VG1TSHZ2Sl9aZ1ZZVTVveVN4U0xWR3BaMXctaG1RbTRWQno1Z0dnOGtWWVVoWkNkdjBJZjkxd3g4Y0lFT2lrSUtOQzU1eVRtS3NrTEs3V3N1Y2Q1Y0lRLUh3cjR1Q0JtZFdfbkl1MVZJQzJ5a2xQSUdxMkV0M0p1dFBkTFEtN1JUZnFWTmhCTVBqVnJ3WWlVRUx1SFllR3R3bHFFcHhiWHc?oc=5",
+      "title": "RBI issues Guidance for banks to ensure human assistance alongside AI-driven services",
+      "summary": null,
+      "source": "The Hindu",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T13:31:21.000Z",
+      "relevance": 34,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
+      ]
+    },
+    {
+      "id": "e79d1fe790fdd4e8b2c08692b6f70d7a",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVEhReU55Q3d4WmFwUGVWZEgwMXplcmRCRFRvNXVDcEtzUnRVUkM4bUVScDFXVEVPaWRNaHhqOEs5MzhWUjlvVXM1b2Qtamxick1wREhHUkl5c0RoSU5rVjZ3QkQxcUxpek5Ca3o4TGRaVFFDRTFtV3hhVnpxdExJb0xqUnotWDFiT3BheldPSnJhdzE1Y0JwTWNwT2I2bHpCLWtsTzdRUQ?oc=5",
+      "title": "Backbase Closes 2026 With Kasisto Acquisition, Global Bank Launches and Top Analyst Recognition for Its AI-Native Banking OS.",
+      "summary": null,
+      "source": "Yahoo Finance",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T09:00:00.000Z",
+      "relevance": 34,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
+      ]
+    },
+    {
+      "id": "32837cff75e4aa07ac6c70ada2e111f8",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaE04SllsVTRKMXBJX2Vvel9XSHVtUm9vcHBRcnBJaVZrRlU3bmh2YjRLRTZ4dUJKTEpUNi1XOHNhNUJWRVBpczNPaXZYUExSQVZrN3ctM3o0YUIyVktqU1kyQnljcmg2dEhkMHZieXk5NGhXUlRUMl93VlN1ZFc0azFCVTJhNU1QZlh3OUk3cEJuZ293WFcyRk9JRQ?oc=5",
+      "title": "Estonian bank LHV launches agentic payments and investing",
+      "summary": null,
+      "source": "Open Banking Expo",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T16:44:36.000Z",
+      "relevance": 60,
+      "ai_intensity": 79,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:payments",
+        "banking_area:investment_banking",
+        "banking_area:it_infrastructure",
+        "ai_type:agentic_ai",
+        "ai_type:generative_ai",
+        "l1_process:p05_relationship_servicing_engagement",
+        "l1_process:p20_payments_cash_operations"
+      ]
+    },
+    {
+      "id": "4c9315cdf22ef3adb4272c451455b0b4",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SUEo2OTBjSUZuWDJxVXJmbG5qUlRjSms3bjJ5VGRzSm5xb1ZxVjRQX0M2bTZqQkd2N0pnblVlLXZBQWdFUHBhSVo3RkFXM1R0Q24wNnMzLWh3TFdzV3FUeF9VSEZRc3BMMG5vc2kxUnhEVmt5c3c?oc=5",
+      "title": "JPMorgan Launches AI Market Lab to Build Financial Foundation Models for Predicting Asset Prices",
+      "summary": null,
+      "source": "finance.biggo.com",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T02:35:00.000Z",
+      "relevance": 39,
+      "ai_intensity": 82,
+      "maturity": "in_production",
+      "maturity_evidence": "launches",
+      "tags": [
+        "region:usa_north_america",
+        "ai_type:generative_ai",
+        "l1_process:p35_technology_platform_engineering",
+        "region:global"
+      ]
+    },
+    {
+      "id": "01563ea0cd8005f9612c29ad5230c241",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ21MaS1vMUMybGVabEFYQU5UT21scG81QmNmRFByVUdWcVd1c2MzejlydEFuclVEVlJucVV0cFJmUEphVkZXWExFWllwRUdrczd1dmRfX0FhMk0ycXFYcU4tV2ZsTkNwZEk3bjFYNnZ5M0dOUnFuVHY2clM4RWVOcF8wcEdaUThJNjV3YV9BTlI1ZEVLVkhINklENmZFVHlaS0pTSC15U04?oc=5",
+      "title": "TrueLayer links UK bank data to Claude via Open Banking",
+      "summary": null,
+      "source": "The Paypers",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T13:59:50.000Z",
+      "relevance": 34,
+      "ai_intensity": 63,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:payments",
+        "ai_type:generative_ai",
+        "region:global"
+      ]
+    },
+    {
+      "id": "79fd4a5c4a489b86681194f6cfe1ef05",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1J3dzBQVlRUUWhrcG9uOFdSMHNOQnBxdTZHMEtveVctU2I5YVdObXpWc3VDVWtoczBqUWRJRVAwTFp2Vm9jS2FORjIxSHU0bE03SDNTR3lkWEFYZm5hWHdPbkVrNU9SU0xCcHJWcHdmREpUZ0doczM0bURQZFZ4Q09qa3NGQUUyQ0k1UlM1UUNYZ1dfNGR3bWljbWhfUldLZUZlTDBreno?oc=5",
+      "title": "Twenty7tec introduces AI-powered bank statement scanning to Steppl",
+      "summary": null,
+      "source": "The Intermediary",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T10:11:15.000Z",
+      "relevance": 50,
+      "ai_intensity": 56,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:retail_banking",
+        "banking_area:risk_compliance",
+        "banking_area:marketing_sales"
+      ]
+    },
+    {
+      "id": "4254cf277f052765c5eb3272dbdf814a",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcjExS2lKYVp2azJ1OHdNNkJGdW1TaU9LQllfZW1GeXRWekZsRlZndHNkc0JwOEhVc1FLYnpoR004Q05ucVA5cEJwRnF6UXo4WmpUN3YtZnpFZWE5ZXJEblZIY1JsWFhkdmJwOHh0eENBZXJGSy1HS3ZSOGgxbmpJOGEzOGRyWWs?oc=5",
+      "title": "MVB Bank Deploys 37 AI Digital Workers, 30 of Which Rely on Claude",
+      "summary": null,
+      "source": "Wisevoter",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T10:12:00.000Z",
+      "relevance": 48,
+      "ai_intensity": 79,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:generative_ai",
+        "ai_type:agentic_ai",
+        "region:global"
+      ]
+    },
+    {
+      "id": "f2c3c9048c158c006880608cfe75e202",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDJBNXZUT2ZGZjNrS1BBaWpSWUEzX1RJVnU4azBrX2VZdDFpWXpVOWhVWFNjMzlmWGJoRUJCdk8zZERsY2o1NjItM2JpZVJoM2J5Vk9CLXYzNnNaakR5WHVxZ2RLWEQxNEtGMlFZVG0tQjZhX1p0VENMamEwOVp1eXh1LTE?oc=5",
+      "title": "TrueLayer Launches AI Money Planning Tool Linking Live UK Bank Data to Claude",
+      "summary": null,
+      "source": "Wisevoter",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T09:39:00.000Z",
+      "relevance": 38,
+      "ai_intensity": 71,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:generative_ai",
+        "region:global"
+      ]
+    },
+    {
+      "id": "029890de22caf3b288b5ca1b693a09d5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONUJzYXotQ1hBNTBveWxjTk0xMk1WVmxvQlVMdUEtQnFKMWI5eE9qZXozdDU3bFJjMEJCNVMyT3VqVFAzZVNITUJrVWRjb2RxSE5BRE5icldxTGJYOFQxbUhad3dMUFNTbTN0Wk10Z0g0T21sSi1sSkhwTEQ3dkJTZTc0cjVLUVJBd3gzZQ?oc=5",
+      "title": "Databricks Launches Financial Services Version of Its Genie AI Agent for Banks and Insurers",
+      "summary": null,
+      "source": "Wisevoter",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T15:40:00.000Z",
+      "relevance": 60,
+      "ai_intensity": 79,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:agentic_ai",
+        "region:global"
+      ]
+    },
+    {
+      "id": "6eaae453b66ea368ebe97326d7125d9e",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDc3aEZVdF8wS19YeHZMVkhpMW5XVGJ3QVlHX0ZQWG5DNlJvQXF1dlY4MHVQb1Y1VDYzZ3ZnRlhHMHdlZkxWZUtVMjRMRy1jOFR5V1lTcE4tajlBUU1OYXBkSWxtN2d1OVg3bV82VmRRdVVzT3k1eGFjN29xd1FOZlVNQWswNXk1amY3aEd6WEhNZ2Rn?oc=5",
+      "title": "Glia Launches Authenticated Workflows, Letting Banks and Credit Unions Build Their Own AI Customer Authentication",
+      "summary": null,
+      "source": "Wisevoter",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T16:43:00.000Z",
+      "relevance": 47,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "bank_category:retail_bank",
+        "l1_process:p13_lending_credit_solutions",
+        "l1_process:p24_fraud_identity_security",
+        "region:global"
+      ]
+    },
+    {
+      "id": "10f2ad995afc9f7bf806d27706d39e84",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBocVdBQWEzampfNnMtZDB6eElNakg1VmlZcUptSkl0YkxYQWYtOEZoUUk2Q2xfWVVKY0x5bE9oVHRxR1QydExtUzZaa2JianVJLVktSGJuaExCM0oweWtWZnVKYTdRRUpNOVdsYWtlS2pIaUloM3F2WnlR?oc=5",
+      "title": "LHV Bank Launches AI Payment Preparation in LHV AI for Estonian Customers",
+      "summary": null,
+      "source": "Wisevoter",
+      "publisher_kind": "media",
+      "published_at": "2026-12-10T14:22:00.000Z",
+      "relevance": 28,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "region:global"
       ]
     },
     {
@@ -2037,6 +2205,24 @@
       ]
     },
     {
+      "id": "b44227745b0b59dcde0f3e6150de6cc6",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpqSXExdjRhb2xITGxaVk4tekpLRDVwYmZnY0dVNVdIdUxuYzZydF9GZ0Ywc2YxajJWTHU4RXh6aXpwenlpeEhnY3cxOEpoZW53NUtYZjhESHdkQnBnMlZBaGJDaUF5OG1EMHVSX1J5Wkh0ajVwS25pMkNTVDZfbk4tWTlya25lMWVuQ2lB?oc=5",
+      "title": "Performativ secures Series A to expand AI wealth management platform",
+      "summary": null,
+      "source": "Private Banker International",
+      "publisher_kind": "media",
+      "published_at": "2026-04-29T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:private_wealth",
+        "l1_process:p07_investment_advisory_proposal",
+        "region:global"
+      ]
+    },
+    {
       "id": "d320ae66c0aecab5c43c92cc17728adf",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWtkM0t3VUFKQmRGZWYzajc3cHdaY0hfamJONjVyN3ozU3FNTVJFSzdTM25teDdiZ3MyNHFGbmpxSkNIRUFVa3ZqNGRVTlFRd3Y0TXpEUVFyaTBuU1A5WXZ3ejFuRHI0MkotWGd6X0s3VktPY3ZabDB4ZHF2cHVJTmREMjViemMwYWFYZ2Vn?oc=5",
       "title": "Anthropic targets financial services with new AI agents",
@@ -2163,29 +2349,6 @@
         "region:usa_north_america",
         "ai_type:generative_ai",
         "region:global"
-      ]
-    },
-    {
-      "id": "2e4bd09f283eea916e6d99747b2b97a1",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLU4xcG9feWkxVkRPcFdiZ3VDelJFOHZ6UkhBU0hHWW52cjl0TE5YNE1qTlY5NllUWkhvUU1rR1N2ekNzOGxpLU5Ddi1zRU1teHFjWFF4eGludUJhY01EXzVJNzVpaEpMVF9MYjQ4bkpSR1JHSlJOWk5OZHNlcjQ1NDBFMm9FWGhqT3VnbFcxSkVScllLLVlIZzRHeUQ?oc=5",
-      "title": "HSBC Suspends Technology Development as AI Cybersecurity Threats Intensify",
-      "summary": null,
-      "source": "Payments Industry Intelligence",
-      "publisher_kind": "media",
-      "published_at": "2026-12-07T14:56:08.000Z",
-      "relevance": 79,
-      "ai_intensity": 56,
-      "maturity": "announced",
-      "maturity_evidence": "announced plans",
-      "tags": [
-        "region:uk",
-        "region:eu",
-        "region:global",
-        "banking_area:it_infrastructure",
-        "banking_area:payments",
-        "bank_category:central_bank_regulator",
-        "l1_process:p20_payments_cash_operations",
-        "l1_process:p29_regulatory_compliance_change"
       ]
     },
     {
@@ -2411,397 +2574,6 @@
       "tags": [
         "region:uk",
         "region:global"
-      ]
-    },
-    {
-      "id": "6535e825b1f1f7157284e92a035e723d",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDBHeGQtWEpDc1lRdl9PeFYzQzlFdTU0cDNCQ0IwWG9BdWZOVzdCU28zTUN0S1AwaUdpOGNDXzQzUHdHZnJvSENFOVl2UFVSVnNwa2lULWJ6V0N4aGxhZHdlU1ZuRVB5MjFGYVZXeG5kdm5EVTJHamNaSFdyOGNWUUxpUS1GWGppZWdMbFpjRXVCNGlCWmprOEJScDFmUWlPWEFn?oc=5",
-      "title": "AI Deepfakes Are a Growing Threat to Financial Advisors",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-06-03T07:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "l1_process:p24_fraud_identity_security",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "d0b52ce7cf67713a863eacf53a634472",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnVOTFVkVmNSaWhBWk53LS1mX21WNDg4SThCcWFvTzBzQnJTc3ZHLVF2Q3gtUlVPUUVDano3MlQ1eXM2SV9LZU5adUxHTG5wUEVfcG9ERTdseG9QcnFRNGxLemQ2bkJWZEdyeFRHMUljTFJTQ0ItVHNOT1N4ci1Ubi1NeU5TaFZ3YXBvb3NxWFY5NmlHTVZ4TjBKWmN5dnhreFVvRGg3cWxfZTVEeTB6SnF3?oc=5",
-      "title": "Savvy Wealth Unveils AI Platform for Advisors",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-04-23T07:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "l1_process:p35_technology_platform_engineering",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "d8357a99d4f8a559dcaca23c37c4b476",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3Q3UDdNbVhDbkpiWGdCUXZYMzl3RGFlUG01djQtdl84UWo4Z3B2N05kSXJOaTNXakEyelBtUlNLWWJiZHFhMEt3OUI4NHBHUXRTempjSVNEZl9ZRXUzeVJTSmZUcDFQTmpUczJiVDU5eHdUU19TQmd5MThrOV8yY1YtVW41RF91OVRnTTRUWkxVWE1ZeDNiRVVkMW5tSHIxMXU0LVF3bHEzb0tnVE5HNTlqNXR5TTlDZl9lQ3pEMGFTWmVBSU5jcDdDXzJ6LXc?oc=5",
-      "title": "Schwab Expands Claude and other AI-Driven Options",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-28T07:00:00.000Z",
-      "relevance": 32,
-      "ai_intensity": 71,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "ai_type:generative_ai",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "687289d649ae65e9381451b80e7acb4a",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmdodEtpVTRseGRsVVdYVGxZc1VDTHFrSjVsRmRSTExrVU1VVy04c18zNTl6QzV1T3l3TzV2RUdHYURqOExmVWF5bGpWcUg2Um9xbWlKQlN2TVE5dk9HMHpNa1c3bFJaMk5sbDNpRlNtNjZCWUtKcHRRakNQREo0ZnU2bEJpcnBqRU9NckFwMzg1STBfb0NSY3UxWFduSDJaQ2psWTkxblRsQQ?oc=5",
-      "title": "Vestmark Opens AI Research Center for Wealth Tech",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-07-01T07:00:00.000Z",
-      "relevance": 25.9,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p35_technology_platform_engineering",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "c47c98e3c5211c72c1b0083fb33ceb7b",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVENGb2V0dWdzWTdxTU9seXdxaDN4WEhXVW1QaTVtbnFVUDBiQUNzR19jTG9PdGV2QVVfSF9ubk5aZ0MtM1lkREdFR2pjZzFjX3UzRVh1Q1M1Z3VOb2RyNzhYX253Vmc5VkREOG5XQ29hQzBKeUVheHdOb1cxck9rQzJ1RjF3eUFMOU11cnRCcUFZeVFjVnItd2FoamVOYzhlTEE?oc=5",
-      "title": "Zeplyn Launches AI Advisor Coaching for Wealth Firms",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-07-24T07:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "bc2109d6c2fd3f805f272337415a73dc",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnBKTVBUcEprMmdaTGlhWEY2d0dydHFTdHpRdnFHMmlkMjdTMTNLTzYwXzZsT3hWdmJwRmtoazVDSUFFV0twZXBGZmpBVnAyWklVRVNuMVBQV2djZHQ2Yk94WE1scEJ4WjltWmhZWVJnd2pLYXpOMXZGNWs4V0tmTmRmWDhma2xjYnc?oc=5",
-      "title": "Arca Raises $64M for AI Wealth Platform",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-06-25T07:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "4813607278d0a4e4abcf1cde57d341e5",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGlpSUNTSlk5eWNxTzRkV3VRd1NiYUN2VTJIaGdRaEViTk85c0J4UDQyWFdlNzVRSnY2anoxZTU2dHBmYXNpbFZ0QmFDVkJ3NXdVYzE2bjZpd1lWVTFRMGVuYURHeHIyd09IUGg1bDJfNmZubXNEZURjUnZlNk9UODNMQmVfVjNNY0lCNk05NWp4ZjNJX1g4bEQzNnRKQkZrZW1r?oc=5",
-      "title": "M1 Launches AI Financial Advisor for Its Clients",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-07T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "0de02b64e1e415e1f25ff8d1c2a997f7",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW9qZHRNSTZKUHFQZVZuS3p5NEEtYjlyMUhWREdDdlZ3Vi1FNk5QUWlnQk51MEJ1Rjl5RjBEWm9mbHBLX2I0SVd1YVhCUDRXY1l1MVVPSm5pcmY5eVh3VzNIeTVlbkdZdC1xT05lRWVuT0ZkTnkyN05UWkRKUlBSN2t3VnNuRXRReGRzVEZhN1dTRlJONnVaTXo2dUF6Ty1IMGtn?oc=5",
-      "title": "Modera Wealth Launches Proprietary AI Platform",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-21T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p35_technology_platform_engineering",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "6395d61821a7303bfcd6dba307b00265",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVlkYUZLdnpUZ1dSeTdWSG1CMGQxVkdCRmFZZEkxanpYb0VtX1duaTdkNWpiX3NMaTlpamlwNG1XRnh6WV9CVnN2WWxpaUg3MVhZbDFyRVVTRWFmR0F0NkN0ZEJUVHd3YnNQLXF2dklZZUlGeGxydktSbFFrd2NweHlOUldLTkNld1ExeW1DQ2hWZkc5SXhRbjRleVgzMUszWlMtMEx4UHBNRXpFYW43YnQ2Tlc4YjRSLXl3MGNJbHBITzF1UHJVQ2cyWQ?oc=5",
-      "title": "Connecticut Wealth Management Hires Subatomic to Build AI OS",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-14T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": "to build",
-      "tags": [
-        "banking_area:private_wealth",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "c9a96d87cf71b03b44bdcec35f6600e9",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObDc1Q1VzTG01U3pQU0hNNEpGenh3bENYUUlNZmxBcU1SRFZubDJsNmVwb0ZlYzBEeDUwcG5tdUpYOG1lMjFDY0lCd0Z2Unc4YVpjY2FySDF3cTJuSlhBVWhlZFNvMnR2alVvak5EcEtNZmtTYVpORnNRRzdYYUJOdEY2RUZEUnRLMFN4QWxrR3FWTGhNcHlvcVhGYlFDTXpIa2FJX1VMZFJxQXRj?oc=5",
-      "title": "Nevis Raises $70M for AI Wealth Platform Growth",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-26T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "5043ca2c1d048d80dce5f4c8a071ac8f",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZm1CbUU2NVdsZ2s1c1QxVURzYXhhNU5Hck4xakRjdVZIZFJocDJtcU5KVmY3YWktOGdPb0NIS3FXNDJ2TGhleTBiUFFOUzNsck1mbXg0ODVWM2FyUXF5dGY5a0xrQ3lHVVNfMVM1RS1oVS1FQnl3QjV2dU5ORFBvWjdZYTQ3dE1MY2VJZ0tleTBMSDU2Ni1iZWU0SldJU2xKTFhhek40d05BNXZyOUdGcU5Ebw?oc=5",
-      "title": "Wealth Management Needs an AI-First Operating Model (Now)",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-02-26T08:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "banking_area:private_wealth",
-        "l1_process:p34_strategy_operating_model_change",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "3578f7d86bae308b664d4b739c7f9536",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1BHMlUyb196d1A0ZjRRQkNYdGhaQXFTQ0ZNbGNZUmFhdmUybVp3TmJNTy1vU1dlVVpLMXNxNnM3RWxRRTFzTW84bVlQOUQ4em1ONHZTR2lGUE95alR2NjVISUtXZElVaWxSWWdHSU1PZ3BueXdqX2J4TWlvY2UzQkozMmt4VjlCbTZUdllKZXgyQjNMeFhQQkZvaGJBWTVTZlZJQ0hJeTR3TnhyeUxtZldRMjZTdUk?oc=5",
-      "title": "Pluto Raises $8.6M for AI Private Market Lending Tool",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-01-06T08:00:00.000Z",
-      "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p13_lending_credit_solutions",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "1b1ace3cdec060fd6045069271c26a07",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzEzcmpVTUxrRV80LUhQdUhHbnp0bHl6SEtBZHNnTE9HSmI0blAxNGhFdkh4SDJ0ekk4Y2Rwdi1yc0s4V0dMeG9rYng1bWRhOGZQN1YyV0dTZkVBWkk2cnFEY2lVelJqTzgwQTdSYWJGdHp0NDBTSmI4LWRmaFNyVUx4Ry1qd2VTaE9FcXBGTFpEYVUyWkVadmZGdmo2YU1FZE9DVFQ3VzI?oc=5",
-      "title": "Advisors Debate AI Hype And ROI At Schwab Impact 2026",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-30T07:00:00.000Z",
-      "relevance": 23.8,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "41fbd28a9cd2fc18eea1d0f02928244b",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlpiMFp4MU1zbHdkdFo1OGhleTlUQ0ZFRVdtV2dMT1VKOEQxNjNYVkdDNTFUNFFEZzFuMVNKTWNkN0puQkJJYWdpUUU4RFVmSmlDcFh5ZkplUUVXR0Jma0R1ODBTS09Bd0s0OXppeEVTYXV6WnZVWV9hODJ6SXlta1BvSjVrdFhGQ2szQkNWc2I?oc=5",
-      "title": "People Moves: Wells Fargo Hires Former Google AI Finance Lead",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-05-27T07:00:00.000Z",
-      "relevance": 25.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "06281866126fae0af4b0ba5c77d9dbc6",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2JJUzBZNElsUHhpemtiMFRsUmVLTnFud0NjQW5hZDFUUXJhaFUwMEgyV054OEs2SWZMZU9DTEdwcDMtdEhzOF9UNWJDOGhlUWNtVk5JNm9IdlN4alVmenpnNHcyOEpQM3BVRFR0NG42UUgwYU1lcTBTbVg5dUZvNi1EZVhKczdKcG9mOS1UaVF6UV83S1FKbzdxR0YyRFo4UHVfUVZmbllVemt3V2ZuYTBiYXN4ZlgwM3lndHdHRjhHYkNkbUZn?oc=5",
-      "title": "AI-Backed Investment Platform Pave Finance Raises $15 million",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-09-14T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "b125fddde2ad06a2debdb8f3c043abc5",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRklNenRMM3lYcjJ5bVlMbkxLbTh1VTNwZjJramFYd2lJZERmZG9sR1FFRnlTZ2tlSVBmN2xkQkN2VTR5aUwyb19yNkFtOTlXWjJTTGRIbm5TRVg4ZlV6eFQwdUtGSUZJbzVzVEFYUy1jQmdybUdQV2t4ZUZFZXRJRDdQMlNOaUtNUm9sTDQzeGJvbk8yV293QmtSclJVbzBycnNMUC1OMXIwNm8?oc=5",
-      "title": "Healthspan Wealth Launches AI Health Tool for Advisors",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-10-22T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "d653183e508ffe3bbeededb95f9ddf2c",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFY0eUhxOURsZlduTWxib1N2aEIyaU1ORUFIQ1lCUXhobFhNSWlZNDVsXzdLTVVVdWdKcEJJb2tHanpkSmlvWlp1N3FVaG5VdlBvbVJ0cFV0Z2tFMHlvTE56TmpsU2JyVTBUcmdCVWtYZVZsUjZ3MHJCOG9RM3lGLUstSVJseTB2SzFwamlqaDN4NndaTmE1MkR2VmZ5RHFvY2ptNWRkQ1ZjUQ?oc=5",
-      "title": "Bloomberg to Acquire Canoe Intelligence for AI-Driven Data",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-07-29T07:00:00.000Z",
-      "relevance": 20.9,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "bank_category:infrastructure_provider",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "a4da12e942c5bd43533081da360c20c1",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjBYTXJBMkg1SG1Hb294NXJlaHBvREtWXzlVVHg0MjJ6WUtmZzJobUQ1LV9ENWc5aXNOYllkN2ZnVzJSVG5JYVI5dWYxemF0NDZYRnlYTGdEUmN3VjJramdqalRyaHhXTkx6ay1jbVk0Wjd0SnpmNXUyOTBmQ0R3cTBhU2pxZTl2YmJzZGFZUUpObDFOOHkwcm5CeGVKWUpuZDNMNXdOVTM?oc=5",
-      "title": "Anthropic Launches Claude for Financial Advisors Tool",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-09-14T07:00:00.000Z",
-      "relevance": 31.2,
-      "ai_intensity": 71,
-      "maturity": "announced",
-      "maturity_evidence": null,
-      "tags": [
-        "ai_type:generative_ai",
-        "l1_process:p07_investment_advisory_proposal",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "87356b50045faa2e33660b2ef6196612",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTNsVW96LVFId3VOa1Flc1hNbV96ZG9HcVR6MXpYNnZsRGRyNHkyR2N4M1JHdVdRLUxTN293bjlwWG1peDVzQk1jSXQwYWE0dklMaHZ6bWpZMU14T0ttX3F1Ni1GdlFFZFlHblU0UTRMS2ZzN1QtclM5ZmpNdWhVXzM0a1BZVDgycWVBNEtjNDhvUQ?oc=5",
-      "title": "Schwab CEO: AI Will Serve Below $1M Clients",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-05-14T07:00:00.000Z",
-      "relevance": 20.9,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "40e3f0c0e242900c3946402283bf4012",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWhJODZIUXlha3NXcGQtbzR6NXB2QXhadjA0SFFobFdXTDE0NUVhSmI1MG5xbnVHSm1nMG1rU1JrSFpUZjRPV0RfT052RUxBSGY0NmdVelp1YkNMY2Vjbm56TWt3Y01Wb0hjT0Z3QjJvTnA0RUd5UjFYS0RpcFI3MXAzWTFRdkxyd2xiUGhwZVVrbGpBaXBoeFdZb2Z6X1YzbjF0dFJHeFVJUWZM?oc=5",
-      "title": "Schwab AI Push To Include Client-Facing AI Agents in June",
-      "summary": null,
-      "source": "Wealth Management",
-      "publisher_kind": "media",
-      "published_at": "2026-04-16T07:00:00.000Z",
-      "relevance": 35.3,
-      "ai_intensity": 79,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "ai_type:agentic_ai",
-        "l1_process:p05_relationship_servicing_engagement",
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "842a151b2a723c6e17749b36c4a1bf5e",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFFJcjNtWGR3QTBDSEZXcHk2Vi1WaDlHVExrWDlNbEdyY1B5OEpUZkpPWk9qb3JjSXcxRExvcDhHZkpQbFdfWGctaEtJOGNSUEV3Njh5NjkzRFlwelRQRjMzb2M4dmtIcWxGLXdDN2ZvcnhJNHhIYVFRRWhNWlBicDNWazVqTjg?oc=5",
-      "title": "Claude d’Anthropic à l’épreuve de la gestion de fortune",
-      "summary": null,
-      "source": "agefi.com",
-      "publisher_kind": "media",
-      "published_at": "2026-03-12T07:00:00.000Z",
-      "relevance": 27.4,
-      "ai_intensity": 71,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "ai_type:generative_ai",
-        "region:switzerland"
-      ]
-    },
-    {
-      "id": "503b29aff82880edf21c8fc735bc3c2f",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2FBWlkxMnRhVldWbVBSYk5kd21McWpZclRiU01PQlhRZGJaOG1saExrQmpvS2ZadHZNZ0pnc0plYm0tWlNlaGd1d2VaUjNMRmxNNVVuS2hWcHkwMmJqNHQwWmVaQnlybzU5LUhBU1BITVR5V1pKMVJ1WlJ4M29CMWpQVzdCM2tQV0x2cUcxOTRZMEY4MUhfSFlMamZkLUpsNlpzNEhEMFdoSTAxQzIwVFhmYjFPT3M?oc=5",
-      "title": "Barclays va supprimer 5000 emplois en misant sur l’intelligence artificielle",
-      "summary": null,
-      "source": "agefi.com",
-      "publisher_kind": "media",
-      "published_at": "2026-10-22T07:00:00.000Z",
-      "relevance": 23.8,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:uk",
-        "region:switzerland"
-      ]
-    },
-    {
-      "id": "fb4f2610f4247b6b64a51ddc71a33b6c",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3Z3TThqTy0xUm42Tml0NFg4VWp1SmNqcGl0TWp6WE9YVWJqQmd2M0VrWkRLTm9sRTJYWlJOS0FPNVMzZlNxM081THZSZ1dMTjF4ZnQ2ak1vMnhpRkl6SS1fdFhGMlR1MGFSLV9TNHpIS0NlSmtFVEd6ZUlNUVhEa09XMEV1TENfMTZGenpfWWNFSV9xMXZpNk5vSVJWeUNabjRoNFZFVmg?oc=5",
-      "title": "La banque norvégienne DNB supprime 400 emplois en misant sur l’IA",
-      "summary": null,
-      "source": "agefi.com",
-      "publisher_kind": "media",
-      "published_at": "2026-10-06T07:00:00.000Z",
-      "relevance": 23,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:switzerland"
       ]
     },
     {
@@ -3201,7 +2973,7 @@
       "source": "American Banker",
       "publisher_kind": "media",
       "published_at": "2026-09-11T07:00:00.000Z",
-      "relevance": 27.9,
+      "relevance": 24.5,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
@@ -3285,22 +3057,6 @@
       "publisher_kind": "media",
       "published_at": "2026-01-02T08:00:00.000Z",
       "relevance": 20.2,
-      "ai_intensity": 48,
-      "maturity": "unknown",
-      "maturity_evidence": null,
-      "tags": [
-        "region:usa_north_america"
-      ]
-    },
-    {
-      "id": "15654bfa8c4be413985a3de4bd22094a",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1lUMHZIZlRXWU1QMDc5MkcySFFFT0lxVk9MZ3Exd0o2M01PSEZkWm5zNDVIOWRwS0ZFbW8xUlF6eG9mVlZvVFdOVENhcWxWMGxZMU5VOWhhX2ZBbktxT1VmSW1MMXA4VnBLRjJXb010cXBwT19nWGxjM2hXbmhyV2g4SVJ4TEJIdS1TblZJOXFhTXRtUUdKTGlzNWZLZw?oc=5",
-      "title": "BankThink Banks are outsourcing their AI strategies to their vendors",
-      "summary": null,
-      "source": "American Banker",
-      "publisher_kind": "media",
-      "published_at": "2026-09-01T07:00:00.000Z",
-      "relevance": 24.5,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
@@ -3508,6 +3264,452 @@
       ]
     },
     {
+      "id": "1329cca6365f7d7ec1b765008d07d6e9",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVRSU0w4eGJPV1ViQjVIdWc5NDNLQXN3ZUhQazQxZXpuNEp0Y2otWDRBcV9jSHV5bTdfaUdiSnJOLUpGcVNheXFOOXFNUTg5OVpWdm5CWHU5Z0t1WWFyRWRzdGFqWHpxOTlGZDR3NHFKUHFZUG5XR3ZWb1E1ajVJQmIwY3dZUTc1S1VzUGVPMTVIa3MydEFBNWRPakk?oc=5",
+      "title": "AI agents are going to test the limits of bank compliance",
+      "summary": null,
+      "source": "American Banker",
+      "publisher_kind": "media",
+      "published_at": "2025-12-12T08:00:00.000Z",
+      "relevance": 38.9,
+      "ai_intensity": 79,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:risk_compliance",
+        "ai_type:agentic_ai",
+        "l1_process:p29_regulatory_compliance_change",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "b5df888edd29241e0780d10d1dfec1fd",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeDF4MDZlUW92aGNrRGRmTFhLUU9zZ09nbHBJVDJIRGxiNHNaeFRLSFVRUzU2a3JKckhkd0ZKQWlrZ3kyRjM1V2dYU1A3Mi0yN0NKWEVIdTlFRWhybl9WeGdMRmJTV01Na29qdWJkMm1fTWdibjNNZ0prNmJMUEU3T3ZyQlM1dWthUkp3YlJOb2pyQzNoRlVFd3VvSk1lV1NVQURxejFiX2l6Zw?oc=5",
+      "title": "BankThink The banking industry is not ready for a world of AI-boosted hackers",
+      "summary": null,
+      "source": "American Banker",
+      "publisher_kind": "media",
+      "published_at": "2026-05-08T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "4f93d316d6cf0f44669f6bcf42c9574a",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3A1VnQyNS0zWGRGdFI1NzVtbFd0UWdIcHNmRDM0RVBVekd5WHdRaHNhdm1Mb3lLdk01MXRSZjNCbFZsaEJsdHk5Z1BrTzdiandNaWJyV3RSYUwtQkYxNE5mSExmS0JDQ09qSE9nbmZUZkhkeDBHbkdCbFlnaXdFYi1MakZwcmdGZ2pXSHNzX2NSX1g3S3c2QlQyYk1aTjFvdFE?oc=5",
+      "title": "BankThink Adding AI to money-laundering compliance introduces new risks",
+      "summary": null,
+      "source": "American Banker",
+      "publisher_kind": "media",
+      "published_at": "2026-07-31T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:risk_compliance",
+        "l1_process:p29_regulatory_compliance_change",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "b93c00b96bf1126a2f00a370aa738613",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGhhTk5mMTVkeFdWQzNQV191WEZyejN2amlEVWltR1lyMV9USVBFQTZTUVl0d1lmOXNRNkpOcDA1MU1kaU52eWVJTjVleFRyNE0yYWVwMHN3bnVMc1lqenpBYjQ2ZkdiRDctT1ZncktheWRYcDlxYmxIeGJTUWVxZjFxUm1MZ3dMZlVkLUhnWktQYnJJU2N4RUgta0d5Q19JdTFj?oc=5",
+      "title": "Fed’s Waller sees transformative potential in AI payments",
+      "summary": null,
+      "source": "American Banker",
+      "publisher_kind": "media",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:payments",
+        "l1_process:p20_payments_cash_operations",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "6535e825b1f1f7157284e92a035e723d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDBHeGQtWEpDc1lRdl9PeFYzQzlFdTU0cDNCQ0IwWG9BdWZOVzdCU28zTUN0S1AwaUdpOGNDXzQzUHdHZnJvSENFOVl2UFVSVnNwa2lULWJ6V0N4aGxhZHdlU1ZuRVB5MjFGYVZXeG5kdm5EVTJHamNaSFdyOGNWUUxpUS1GWGppZWdMbFpjRXVCNGlCWmprOEJScDFmUWlPWEFn?oc=5",
+      "title": "AI Deepfakes Are a Growing Threat to Financial Advisors",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-06-03T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "l1_process:p24_fraud_identity_security",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "d0b52ce7cf67713a863eacf53a634472",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnVOTFVkVmNSaWhBWk53LS1mX21WNDg4SThCcWFvTzBzQnJTc3ZHLVF2Q3gtUlVPUUVDano3MlQ1eXM2SV9LZU5adUxHTG5wUEVfcG9ERTdseG9QcnFRNGxLemQ2bkJWZEdyeFRHMUljTFJTQ0ItVHNOT1N4ci1Ubi1NeU5TaFZ3YXBvb3NxWFY5NmlHTVZ4TjBKWmN5dnhreFVvRGg3cWxfZTVEeTB6SnF3?oc=5",
+      "title": "Savvy Wealth Unveils AI Platform for Advisors",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-04-23T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "l1_process:p35_technology_platform_engineering",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "d8357a99d4f8a559dcaca23c37c4b476",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3Q3UDdNbVhDbkpiWGdCUXZYMzl3RGFlUG01djQtdl84UWo4Z3B2N05kSXJOaTNXakEyelBtUlNLWWJiZHFhMEt3OUI4NHBHUXRTempjSVNEZl9ZRXUzeVJTSmZUcDFQTmpUczJiVDU5eHdUU19TQmd5MThrOV8yY1YtVW41RF91OVRnTTRUWkxVWE1ZeDNiRVVkMW5tSHIxMXU0LVF3bHEzb0tnVE5HNTlqNXR5TTlDZl9lQ3pEMGFTWmVBSU5jcDdDXzJ6LXc?oc=5",
+      "title": "Schwab Expands Claude and other AI-Driven Options",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-28T07:00:00.000Z",
+      "relevance": 32,
+      "ai_intensity": 71,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:generative_ai",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "687289d649ae65e9381451b80e7acb4a",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmdodEtpVTRseGRsVVdYVGxZc1VDTHFrSjVsRmRSTExrVU1VVy04c18zNTl6QzV1T3l3TzV2RUdHYURqOExmVWF5bGpWcUg2Um9xbWlKQlN2TVE5dk9HMHpNa1c3bFJaMk5sbDNpRlNtNjZCWUtKcHRRakNQREo0ZnU2bEJpcnBqRU9NckFwMzg1STBfb0NSY3UxWFduSDJaQ2psWTkxblRsQQ?oc=5",
+      "title": "Vestmark Opens AI Research Center for Wealth Tech",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-07-01T07:00:00.000Z",
+      "relevance": 25.9,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p35_technology_platform_engineering",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "bc2109d6c2fd3f805f272337415a73dc",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnBKTVBUcEprMmdaTGlhWEY2d0dydHFTdHpRdnFHMmlkMjdTMTNLTzYwXzZsT3hWdmJwRmtoazVDSUFFV0twZXBGZmpBVnAyWklVRVNuMVBQV2djZHQ2Yk94WE1scEJ4WjltWmhZWVJnd2pLYXpOMXZGNWs4V0tmTmRmWDhma2xjYnc?oc=5",
+      "title": "Arca Raises $64M for AI Wealth Platform",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-06-25T07:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "4813607278d0a4e4abcf1cde57d341e5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGlpSUNTSlk5eWNxTzRkV3VRd1NiYUN2VTJIaGdRaEViTk85c0J4UDQyWFdlNzVRSnY2anoxZTU2dHBmYXNpbFZ0QmFDVkJ3NXdVYzE2bjZpd1lWVTFRMGVuYURHeHIyd09IUGg1bDJfNmZubXNEZURjUnZlNk9UODNMQmVfVjNNY0lCNk05NWp4ZjNJX1g4bEQzNnRKQkZrZW1r?oc=5",
+      "title": "M1 Launches AI Financial Advisor for Its Clients",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-07T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "0de02b64e1e415e1f25ff8d1c2a997f7",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW9qZHRNSTZKUHFQZVZuS3p5NEEtYjlyMUhWREdDdlZ3Vi1FNk5QUWlnQk51MEJ1Rjl5RjBEWm9mbHBLX2I0SVd1YVhCUDRXY1l1MVVPSm5pcmY5eVh3VzNIeTVlbkdZdC1xT05lRWVuT0ZkTnkyN05UWkRKUlBSN2t3VnNuRXRReGRzVEZhN1dTRlJONnVaTXo2dUF6Ty1IMGtn?oc=5",
+      "title": "Modera Wealth Launches Proprietary AI Platform",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-21T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p35_technology_platform_engineering",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "6395d61821a7303bfcd6dba307b00265",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVlkYUZLdnpUZ1dSeTdWSG1CMGQxVkdCRmFZZEkxanpYb0VtX1duaTdkNWpiX3NMaTlpamlwNG1XRnh6WV9CVnN2WWxpaUg3MVhZbDFyRVVTRWFmR0F0NkN0ZEJUVHd3YnNQLXF2dklZZUlGeGxydktSbFFrd2NweHlOUldLTkNld1ExeW1DQ2hWZkc5SXhRbjRleVgzMUszWlMtMEx4UHBNRXpFYW43YnQ2Tlc4YjRSLXl3MGNJbHBITzF1UHJVQ2cyWQ?oc=5",
+      "title": "Connecticut Wealth Management Hires Subatomic to Build AI OS",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-14T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": "to build",
+      "tags": [
+        "banking_area:private_wealth",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "c9a96d87cf71b03b44bdcec35f6600e9",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObDc1Q1VzTG01U3pQU0hNNEpGenh3bENYUUlNZmxBcU1SRFZubDJsNmVwb0ZlYzBEeDUwcG5tdUpYOG1lMjFDY0lCd0Z2Unc4YVpjY2FySDF3cTJuSlhBVWhlZFNvMnR2alVvak5EcEtNZmtTYVpORnNRRzdYYUJOdEY2RUZEUnRLMFN4QWxrR3FWTGhNcHlvcVhGYlFDTXpIa2FJX1VMZFJxQXRj?oc=5",
+      "title": "Nevis Raises $70M for AI Wealth Platform Growth",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-26T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "5043ca2c1d048d80dce5f4c8a071ac8f",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZm1CbUU2NVdsZ2s1c1QxVURzYXhhNU5Hck4xakRjdVZIZFJocDJtcU5KVmY3YWktOGdPb0NIS3FXNDJ2TGhleTBiUFFOUzNsck1mbXg0ODVWM2FyUXF5dGY5a0xrQ3lHVVNfMVM1RS1oVS1FQnl3QjV2dU5ORFBvWjdZYTQ3dE1MY2VJZ0tleTBMSDU2Ni1iZWU0SldJU2xKTFhhek40d05BNXZyOUdGcU5Ebw?oc=5",
+      "title": "Wealth Management Needs an AI-First Operating Model (Now)",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-02-26T08:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "banking_area:private_wealth",
+        "l1_process:p34_strategy_operating_model_change",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "3578f7d86bae308b664d4b739c7f9536",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1BHMlUyb196d1A0ZjRRQkNYdGhaQXFTQ0ZNbGNZUmFhdmUybVp3TmJNTy1vU1dlVVpLMXNxNnM3RWxRRTFzTW84bVlQOUQ4em1ONHZTR2lGUE95alR2NjVISUtXZElVaWxSWWdHSU1PZ3BueXdqX2J4TWlvY2UzQkozMmt4VjlCbTZUdllKZXgyQjNMeFhQQkZvaGJBWTVTZlZJQ0hJeTR3TnhyeUxtZldRMjZTdUk?oc=5",
+      "title": "Pluto Raises $8.6M for AI Private Market Lending Tool",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-01-06T08:00:00.000Z",
+      "relevance": 20.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p13_lending_credit_solutions",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "1b1ace3cdec060fd6045069271c26a07",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzEzcmpVTUxrRV80LUhQdUhHbnp0bHl6SEtBZHNnTE9HSmI0blAxNGhFdkh4SDJ0ekk4Y2Rwdi1yc0s4V0dMeG9rYng1bWRhOGZQN1YyV0dTZkVBWkk2cnFEY2lVelJqTzgwQTdSYWJGdHp0NDBTSmI4LWRmaFNyVUx4Ry1qd2VTaE9FcXBGTFpEYVUyWkVadmZGdmo2YU1FZE9DVFQ3VzI?oc=5",
+      "title": "Advisors Debate AI Hype And ROI At Schwab Impact 2026",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-30T07:00:00.000Z",
+      "relevance": 23.8,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "41fbd28a9cd2fc18eea1d0f02928244b",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlpiMFp4MU1zbHdkdFo1OGhleTlUQ0ZFRVdtV2dMT1VKOEQxNjNYVkdDNTFUNFFEZzFuMVNKTWNkN0puQkJJYWdpUUU4RFVmSmlDcFh5ZkplUUVXR0Jma0R1ODBTS09Bd0s0OXppeEVTYXV6WnZVWV9hODJ6SXlta1BvSjVrdFhGQ2szQkNWc2I?oc=5",
+      "title": "People Moves: Wells Fargo Hires Former Google AI Finance Head",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-05-27T07:00:00.000Z",
+      "relevance": 25.2,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "06281866126fae0af4b0ba5c77d9dbc6",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2JJUzBZNElsUHhpemtiMFRsUmVLTnFud0NjQW5hZDFUUXJhaFUwMEgyV054OEs2SWZMZU9DTEdwcDMtdEhzOF9UNWJDOGhlUWNtVk5JNm9IdlN4alVmenpnNHcyOEpQM3BVRFR0NG42UUgwYU1lcTBTbVg5dUZvNi1EZVhKczdKcG9mOS1UaVF6UV83S1FKbzdxR0YyRFo4UHVfUVZmbllVemt3V2ZuYTBiYXN4ZlgwM3lndHdHRjhHYkNkbUZn?oc=5",
+      "title": "AI-Backed Investment Platform Pave Finance Raises $15 million",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-09-14T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "b125fddde2ad06a2debdb8f3c043abc5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRklNenRMM3lYcjJ5bVlMbkxLbTh1VTNwZjJramFYd2lJZERmZG9sR1FFRnlTZ2tlSVBmN2xkQkN2VTR5aUwyb19yNkFtOTlXWjJTTGRIbm5TRVg4ZlV6eFQwdUtGSUZJbzVzVEFYUy1jQmdybUdQV2t4ZUZFZXRJRDdQMlNOaUtNUm9sTDQzeGJvbk8yV293QmtSclJVbzBycnNMUC1OMXIwNm8?oc=5",
+      "title": "Healthspan Wealth Launches AI Health Tool for Advisors",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-10-22T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "d653183e508ffe3bbeededb95f9ddf2c",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFY0eUhxOURsZlduTWxib1N2aEIyaU1ORUFIQ1lCUXhobFhNSWlZNDVsXzdLTVVVdWdKcEJJb2tHanpkSmlvWlp1N3FVaG5VdlBvbVJ0cFV0Z2tFMHlvTE56TmpsU2JyVTBUcmdCVWtYZVZsUjZ3MHJCOG9RM3lGLUstSVJseTB2SzFwamlqaDN4NndaTmE1MkR2VmZ5RHFvY2ptNWRkQ1ZjUQ?oc=5",
+      "title": "Bloomberg to Acquire Canoe Intelligence for AI-Driven Data",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-07-29T07:00:00.000Z",
+      "relevance": 20.9,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "bank_category:infrastructure_provider",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "a4da12e942c5bd43533081da360c20c1",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjBYTXJBMkg1SG1Hb294NXJlaHBvREtWXzlVVHg0MjJ6WUtmZzJobUQ1LV9ENWc5aXNOYllkN2ZnVzJSVG5JYVI5dWYxemF0NDZYRnlYTGdEUmN3VjJramdqalRyaHhXTkx6ay1jbVk0Wjd0SnpmNXUyOTBmQ0R3cTBhU2pxZTl2YmJzZGFZUUpObDFOOHkwcm5CeGVKWUpuZDNMNXdOVTM?oc=5",
+      "title": "Anthropic Launches Claude for Financial Advisors Tool",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-09-14T07:00:00.000Z",
+      "relevance": 31.2,
+      "ai_intensity": 71,
+      "maturity": "announced",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:generative_ai",
+        "l1_process:p07_investment_advisory_proposal",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "87356b50045faa2e33660b2ef6196612",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTNsVW96LVFId3VOa1Flc1hNbV96ZG9HcVR6MXpYNnZsRGRyNHkyR2N4M1JHdVdRLUxTN293bjlwWG1peDVzQk1jSXQwYWE0dklMaHZ6bWpZMU14T0ttX3F1Ni1GdlFFZFlHblU0UTRMS2ZzN1QtclM5ZmpNdWhVXzM0a1BZVDgycWVBNEtjNDhvUQ?oc=5",
+      "title": "Schwab CEO: AI Will Serve Below $1M Clients",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-05-14T07:00:00.000Z",
+      "relevance": 20.9,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "40e3f0c0e242900c3946402283bf4012",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWhJODZIUXlha3NXcGQtbzR6NXB2QXhadjA0SFFobFdXTDE0NUVhSmI1MG5xbnVHSm1nMG1rU1JrSFpUZjRPV0RfT052RUxBSGY0NmdVelp1YkNMY2Vjbm56TWt3Y01Wb0hjT0Z3QjJvTnA0RUd5UjFYS0RpcFI3MXAzWTFRdkxyd2xiUGhwZVVrbGpBaXBoeFdZb2Z6X1YzbjF0dFJHeFVJUWZM?oc=5",
+      "title": "Schwab AI Push To Include Client-Facing AI Agents in June",
+      "summary": null,
+      "source": "Wealth Management",
+      "publisher_kind": "media",
+      "published_at": "2026-04-16T07:00:00.000Z",
+      "relevance": 35.3,
+      "ai_intensity": 79,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:agentic_ai",
+        "l1_process:p05_relationship_servicing_engagement",
+        "region:usa_north_america"
+      ]
+    },
+    {
+      "id": "842a151b2a723c6e17749b36c4a1bf5e",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFFJcjNtWGR3QTBDSEZXcHk2Vi1WaDlHVExrWDlNbEdyY1B5OEpUZkpPWk9qb3JjSXcxRExvcDhHZkpQbFdfWGctaEtJOGNSUEV3Njh5NjkzRFlwelRQRjMzb2M4dmtIcWxGLXdDN2ZvcnhJNHhIYVFRRWhNWlBicDNWazVqTjg?oc=5",
+      "title": "Claude d’Anthropic à l’épreuve de la gestion de fortune",
+      "summary": null,
+      "source": "agefi.com",
+      "publisher_kind": "media",
+      "published_at": "2026-03-12T07:00:00.000Z",
+      "relevance": 27.4,
+      "ai_intensity": 71,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "ai_type:generative_ai",
+        "region:switzerland"
+      ]
+    },
+    {
+      "id": "503b29aff82880edf21c8fc735bc3c2f",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2FBWlkxMnRhVldWbVBSYk5kd21McWpZclRiU01PQlhRZGJaOG1saExrQmpvS2ZadHZNZ0pnc0plYm0tWlNlaGd1d2VaUjNMRmxNNVVuS2hWcHkwMmJqNHQwWmVaQnlybzU5LUhBU1BITVR5V1pKMVJ1WlJ4M29CMWpQVzdCM2tQV0x2cUcxOTRZMEY4MUhfSFlMamZkLUpsNlpzNEhEMFdoSTAxQzIwVFhmYjFPT3M?oc=5",
+      "title": "Barclays va supprimer 5000 emplois en misant sur l’intelligence artificielle",
+      "summary": null,
+      "source": "agefi.com",
+      "publisher_kind": "media",
+      "published_at": "2026-10-22T07:00:00.000Z",
+      "relevance": 23.8,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:uk",
+        "region:switzerland"
+      ]
+    },
+    {
+      "id": "fb4f2610f4247b6b64a51ddc71a33b6c",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3Z3TThqTy0xUm42Tml0NFg4VWp1SmNqcGl0TWp6WE9YVWJqQmd2M0VrWkRLTm9sRTJYWlJOS0FPNVMzZlNxM081THZSZ1dMTjF4ZnQ2ak1vMnhpRkl6SS1fdFhGMlR1MGFSLV9TNHpIS0NlSmtFVEd6ZUlNUVhEa09XMEV1TENfMTZGenpfWWNFSV9xMXZpNk5vSVJWeUNabjRoNFZFVmg?oc=5",
+      "title": "La banque norvégienne DNB supprime 400 emplois en misant sur l’IA",
+      "summary": null,
+      "source": "agefi.com",
+      "publisher_kind": "media",
+      "published_at": "2026-10-06T07:00:00.000Z",
+      "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:switzerland"
+      ]
+    },
+    {
       "id": "6b11183cb61ac818d754591b34025665",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lpUVlNX2lGMjRLUUYweVJZVTM5VThVWkVrZmlWMHk5ZDVDV1V2UUNDOU9ZVVBBRUN5c3NnUVNIdjBkeXZtbmgwcWFza29oRFNTb2lLLWhlMkx1ckl1V09aLUpzQXg1Zkd4bXhycGNkM3A0TmlnRWcxMG0zZ2RXZGlHQ3BWWGxlRGh2VzUzbmtzTnlnZlVXNjJYRlNyMVpSbV9WMmlMb3Q3dzBGV1N3MUE1dURMQk5DRlE?oc=5",
       "title": "La banque norvégienne DNB supprime 400 emplois au profit de l’IA",
@@ -3516,6 +3718,22 @@
       "publisher_kind": "media",
       "published_at": "2026-10-06T07:00:00.000Z",
       "relevance": 23,
+      "ai_intensity": 48,
+      "maturity": "unknown",
+      "maturity_evidence": null,
+      "tags": [
+        "region:switzerland"
+      ]
+    },
+    {
+      "id": "5e60b841426263233f59a99c2aa1b7f1",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnpTbG11UGV1V0VITXJCb0pMTF9UY1RWWWQxNTZUWXFkd0tTUmRnOVpia3dQMjhNYU9PR191cTFnVGJNUy1WVENzUFltdDA2ZnVQdzNMS0ZFem0wYlRfQm92dThETVIzc24zcVU0SUtUVl9OR1NRcDR2cHRqUm5DcnNta0tpYVJUV2FmWXhaZlNuM3FzYnVKWURQM1pXRUp1?oc=5",
+      "title": "A un moment, les agents d’IA feront du trading entre eux",
+      "summary": null,
+      "source": "allnews.ch",
+      "publisher_kind": "media",
+      "published_at": "2026-05-20T07:00:00.000Z",
+      "relevance": 20.2,
       "ai_intensity": 48,
       "maturity": "unknown",
       "maturity_evidence": null,
