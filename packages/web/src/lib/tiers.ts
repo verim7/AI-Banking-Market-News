@@ -206,6 +206,8 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Sh Suhyup Bank', group: 'tier3', basis: 'South Korean fisheries cooperative bank', aliases: ['Suhyup Bank'] },
   { name: 'iM Bank', group: 'tier3', basis: 'South Korean commercial bank (formerly DGB Daegu Bank)', aliases: ['DGB Daegu Bank'] },
   { name: 'Kyoto Bank', group: 'tier3', basis: 'Japanese regional bank' },
+  { name: 'Hekikai Shinkin Bank', group: 'tier3', basis: 'Japanese shinkin cooperative bank' },
+  { name: 'Ally Financial', group: 'tier3', basis: 'US consumer bank holding company', aliases: ['Ally Bank'] },
   { name: 'Bank Hapoalim', group: 'tier3', basis: 'Israeli commercial bank', aliases: ['Hapoalim'] },
   { name: 'VR Bank Rhein Ahr Eifel', group: 'tier3', basis: 'German cooperative bank (Volksbank)', aliases: ['VR Bank RheinAhrEifel'] },
   { name: 'Dukhan Bank', group: 'tier3', basis: 'Qatari Islamic bank' },
