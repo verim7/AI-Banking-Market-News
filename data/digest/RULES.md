@@ -14,6 +14,7 @@ setting the code expects.
 | `tier1Month.enabled` | true | Whether the email ends with the Tier 1 section. |
 | `tier1Month.maxItems` | 6 | How many lines that section carries at most. |
 | `tier1Month.previousMonthBeforeDay` | 8 | Before the 8th of a month the section shows the previous month in full ("September"). From the 8th it shows the month so far ("October so far"). Early in a month, "so far" would only repeat the week above it. |
+| `notice` | (empty) | A one-off line in bold under the opening line, e.g. why an issue is longer than usual. Empty for an ordinary issue; clear it once the issue has gone out. |
 
 ## What goes in, and in what order
 

@@ -425,6 +425,7 @@ export function renderDigest(m: DigestModel, opts: RenderOptions): RenderedDiges
       + `<p style="margin:4px 0 0;font-size:15px;line-height:1.4;color:${C.secondary};">${esc(range)}</p>`
       + `<p style="margin:14px 0 0;font-size:15px;line-height:1.5;color:${C.text};">`
       + `${esc(INTRO)}</p>`
+      + (m.notice ? `<p style="margin:10px 0 0;font-size:15px;line-height:1.5;font-weight:600;color:${C.text};">${esc(m.notice)}</p>` : '')
       + `</td></tr>`,
     opts.previewNote
       ? `<tr><td class="px" style="padding:14px 32px 0;">${p(`Preview note: ${esc(opts.previewNote)}`,
@@ -512,6 +513,7 @@ function renderText(m: DigestModel, opts: RenderOptions, range: string): string 
     '',
     INTRO,
     '',
+    ...(m.notice ? [m.notice, ''] : []),
   ];
   if (opts.previewNote) out.push(`Preview note: ${opts.previewNote}`, '');
   if (opts.summary?.sentences.length) {

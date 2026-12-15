@@ -463,6 +463,17 @@ describe('Tier 1 this month', () => {
   });
 });
 
+describe('the one-off notice', () => {
+  it('shows under the opening line, in both parts, only when the rules set one', () => {
+    const plain = renderDigest(week(), { dashboardUrl: 'https://x', summary: null });
+    expect(plain.text).not.toContain('longer than usual');
+    const m = { ...week(), notice: 'This issue is longer than usual.' };
+    const r = renderDigest(m, { dashboardUrl: 'https://x', summary: null });
+    expect(r.html).toContain('This issue is longer than usual.');
+    expect(r.text.indexOf('This issue is longer than usual.')).toBeGreaterThan(r.text.indexOf(INTRO));
+  });
+});
+
 describe('the rules file', () => {
   it('is what the model expects, so an edit to it cannot break the brief silently', () => {
     const rules = JSON.parse(readFileSync(

@@ -38,12 +38,18 @@ export interface DigestRules {
      */
     previousMonthBeforeDay: number;
   };
+  /**
+   * A one-off line under the opening, in the editor's words: "this issue is
+   * longer because …". Empty for an ordinary issue.
+   */
+  notice: string;
 }
 
 export const DEFAULT_RULES: DigestRules = {
   windowDays: 7,
   newsLimit: 5,
   tier1Month: { enabled: true, maxItems: 6, previousMonthBeforeDay: 8 },
+  notice: '',
 };
 
 export interface DigestRow {
@@ -160,6 +166,8 @@ export interface DigestModel {
   tier1Month: DigestTier1Month | null;
   weekly: { week: string; n: number; useCases?: number }[];
   message: string;
+  /** The rules' one-off notice; absent or empty in an ordinary issue. */
+  notice?: string;
 }
 
 export const DAY = 86_400_000;
@@ -304,6 +312,7 @@ export function buildModel(input: DigestInput, week: string, rules: DigestRules 
     tier1Month,
     weekly: input.weekly,
     message: keyMessage(running, all.length, windowDays),
+    ...(rules.notice?.trim() ? { notice: rules.notice.trim() } : {}),
   };
 }
 
