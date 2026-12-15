@@ -27,6 +27,9 @@ sent.
 - `taskAttested` must pass: at least half of the task's content words are in
   the quote. `npm test` and `review-apply` refuse an A that fails.
 - The actor is the institution that runs it, not the vendor that sells it.
+- The actor must be a bank (or a provider or regulator, as in `tiers.ts`).
+  A non-bank lender, such as an Indian NBFC, is not a bank: grade its use
+  case B (the editor's call, 15 December, on Piramal Finance).
 - Grade the article, not the story. A report that does not name the task is a
   B, even when other outlets' reports of the same launch are A's.
 
