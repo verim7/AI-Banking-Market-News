@@ -206,6 +206,9 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Sh Suhyup Bank', group: 'tier3', basis: 'South Korean fisheries cooperative bank', aliases: ['Suhyup Bank'] },
   { name: 'iM Bank', group: 'tier3', basis: 'South Korean commercial bank (formerly DGB Daegu Bank)', aliases: ['DGB Daegu Bank'] },
   { name: 'Kyoto Bank', group: 'tier3', basis: 'Japanese regional bank' },
+  { name: 'Piramal Finance', group: 'tier3', basis: 'Indian non-bank lender (NBFC)' },
+  { name: 'Boubyan Bank', group: 'tier3', basis: 'Kuwaiti Islamic bank', aliases: ['Boubyan'] },
+  { name: 'Dukascopy Bank', group: 'tier3', basis: 'Swiss online bank and FX broker', aliases: ['Dukascopy'] },
   { name: 'Hekikai Shinkin Bank', group: 'tier3', basis: 'Japanese shinkin cooperative bank' },
   { name: 'Ally Financial', group: 'tier3', basis: 'US consumer bank holding company', aliases: ['Ally Bank'] },
   { name: 'Bank Hapoalim', group: 'tier3', basis: 'Israeli commercial bank', aliases: ['Hapoalim'] },
@@ -247,6 +250,7 @@ export const INSTITUTIONS: readonly Institution[] = [
 
   /* ----------------------------------------------------- digital banks */
   { name: 'Starling Bank', group: 'digital', basis: 'UK digital bank', aliases: ['Starling'] },
+  { name: 'iFAST Global Bank', group: 'digital', basis: 'UK digital bank (iFAST Corporation)' },
   { name: 'Revolut', group: 'digital', basis: 'Digital bank, licensed in the EU and UK' },
   { name: 'Monzo', group: 'digital', basis: 'UK digital bank' },
   { name: 'Toss Bank', group: 'digital', basis: 'South Korean digital bank' },
