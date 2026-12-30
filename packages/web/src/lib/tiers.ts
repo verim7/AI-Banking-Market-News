@@ -148,7 +148,7 @@ export const INSTITUTIONS: readonly Institution[] = [
   { name: 'Shinhan Bank', group: 'tier2', basis: 'Korean D-SIB (FSC)', aliases: ['Shinhan'] },
   { name: 'Hana Bank', group: 'tier2', basis: 'Korean D-SIB (FSC)', aliases: ['KEB Hana Bank'] },
   { name: 'Alfa-Bank', group: 'tier2', basis: 'Russian D-SIB (Bank of Russia)', aliases: ['Alfa Bank'] },
-  { name: 'Woori Bank', group: 'tier2', basis: 'Korean D-SIB (FSC)', aliases: ['Woori'] },
+  { name: 'Woori Bank', group: 'tier2', basis: 'Korean D-SIB (FSC)', aliases: ['Woori', 'Woori Financial Group'] },
   { name: 'NH NongHyup Bank', group: 'tier2', basis: 'Korean D-SIB (FSC)', aliases: ['NongHyup Bank'] },
   { name: 'State Bank of India', group: 'tier2', basis: 'Indian D-SIB (RBI)', aliases: ['SBI'] },
   { name: 'HDFC Bank', group: 'tier2', basis: 'Indian D-SIB (RBI)' },
